@@ -40,7 +40,7 @@
       }
     }
   };
-  document.querySelectorAll('.source-feature-card h2').forEach(sentenceCase);
+
   heroControls.forEach(button=>button.addEventListener('click',()=>{
     const index=Number(button.dataset.heroControl),slide=heroSlides[index];
     if(!slide)return;
@@ -54,10 +54,62 @@
     document.querySelectorAll('[data-hero-image]').forEach(image=>{image.hidden=Number(image.dataset.heroImage)!==index;});
     heroControls.forEach(control=>control.setAttribute('aria-pressed',String(control===button)));
   }));
-  document.querySelectorAll('a[data-service]').forEach((a) => a.addEventListener('click',()=>{
-    const select=document.querySelector('#service');
-    if(select) select.value=a.dataset.service || '';
-  }));
+  // All four lists and their links remain available without JavaScript.
+  const finder = document.querySelector('.finder');
+  if (finder) {
+    const links = [...finder.querySelectorAll('.finder-menu a')];
+    const panels = [...finder.querySelectorAll('.finder-results section')];
+    const show = (hash) => {
+      const active = links.find(a => a.hash === hash) || links[0];
+      for (const link of links) {
+        if (link === active) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      for (const language of document.querySelectorAll('.language-switch a')) {
+        language.hash = hash === active.hash ? hash : '';
+      }
+      for (const panel of panels) panel.hidden = '#' + panel.id !== active.hash;
+    };
+    finder.classList.add('enhanced');
+    const fromLocation = () => {
+      if (links.some(link => link.hash === location.hash)) {
+        show(location.hash);
+        finder.scrollIntoView();
+      }
+    };
+    show(location.hash);
+    if (links.some(link => link.hash === location.hash)) finder.scrollIntoView();
+    window.addEventListener('hashchange', fromLocation);
+    for (const link of [...links, ...document.querySelectorAll('.hero-bottom a')]) {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        show(link.hash);
+        if (link.hash !== location.hash) history.pushState(null, '', link.hash);
+        if (!finder.contains(link)) {
+          finder.querySelector('[aria-current]').focus({preventScroll: true});
+          finder.scrollIntoView();
+        }
+      });
+    }
+  }
+
+  // Only carry recognized public product codes across language changes.
+  const select = document.querySelector('#service');
+  const requested = new URLSearchParams(location.search).get('tipo');
+  if (select) {
+    const updateLanguageLinks = () => {
+      document.querySelectorAll('.language-switch a').forEach(link => {
+        link.search = select.value ? new URLSearchParams({tipo: select.value}).toString() : '';
+      });
+    };
+    if (requested && [...select.options].some(option => option.value === requested)) {
+      select.value = requested;
+      updateLanguageLinks();
+    }
+    select.addEventListener('change', updateLanguageLinks);
+    select.form.addEventListener('reset', () => queueMicrotask(updateLanguageLinks));
+  }
   document.querySelector('#interest-form')?.addEventListener('submit', async (event)=>{
     event.preventDefault();
     const form=event.currentTarget;

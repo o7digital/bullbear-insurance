@@ -1,25 +1,13 @@
 [
   {
-    "key": "9ae3a6d95ad602c1a38e71c1",
-    "value": "Bull",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "438daab16d400cfbe4ae91c9",
-    "value": "Bear Insurance Broker | Seguros en México",
+    "key": "7f90cef1189e7b8f0ea7b978",
+    "value": "Bull & Bear Insurance Broker | Seguros en México",
     "section": "Inicio",
     "page": "/"
   },
   {
     "key": "9eb42d3c1740e0fdd1a053da",
     "value": "Asesoría y asistencia en la administración de riesgos. Seguros personales, empresariales, protección de datos y líneas financieras.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "7f90cef1189e7b8f0ea7b978",
-    "value": "Bull & Bear Insurance Broker | Seguros en México",
     "section": "Inicio",
     "page": "/"
   },
@@ -32,24 +20,6 @@
   {
     "key": "fdab69210d5cdafd00ef529d",
     "value": "Saltar al contenido",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "799fb4343489825aa45e50c8",
-    "value": "BULL",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "c43f989edffaa02cd9050957",
-    "value": "BEAR",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "0cd89d639636fc2703ec55f0",
-    "value": "INSURANCE BROKER",
     "section": "Inicio",
     "page": "/"
   },
@@ -72,26 +42,20 @@
     "page": "/"
   },
   {
-    "key": "75e53f49d8f698c34386adc8",
-    "value": "Sobre nosotros",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
     "key": "f598138f026c1d91c2a6a23b",
     "value": "Productos",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "b589db65da85f262f446e929",
-    "value": "Lineas Financieras",
+    "key": "ec0853a2c7e755ac310c7636",
+    "value": "Líneas financieras",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "b3637e447fdcab4d82db097b",
-    "value": "Cuidado personal",
+    "key": "1466a702ae5aa2f0dc7433a4",
+    "value": "Seguros de personas",
     "section": "Inicio",
     "page": "/"
   },
@@ -104,6 +68,24 @@
   {
     "key": "b19c4ec30a21275ed745b3e6",
     "value": "Autos",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "03e59094f61f97c9d922a752",
+    "value": "Ver todos los seguros",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "75e53f49d8f698c34386adc8",
+    "value": "Sobre nosotros",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "04f58dc422f5393bfb880e66",
+    "value": "Artículos",
     "section": "Inicio",
     "page": "/"
   },
@@ -132,8 +114,8 @@
     "page": "/"
   },
   {
-    "key": "ff071a13edad3b198a0b6bd7",
-    "value": "BEAR / INSURANCE BROKER",
+    "key": "fc76351c18f43792f5011ec0",
+    "value": "Seguros en México",
     "section": "Inicio",
     "page": "/"
   },
@@ -158,12 +140,6 @@
   {
     "key": "b055d1a0bde2d74696688420",
     "value": "Conoce nuestras soluciones",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "9622839329dbce44ca3a2b36",
-    "value": "EL FUTURO MERECE UNA MEJOR PERSPECTIVA",
     "section": "Inicio",
     "page": "/"
   },
@@ -216,176 +192,44 @@
     "page": "/"
   },
   {
-    "key": "b605739fec7001b64f373dde",
-    "value": "CIUDAD DE MÉXICO · MÉXICO",
+    "key": "f75ddb5685a3d0137f6c13e8",
+    "value": "Soluciones",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "a3f405d351e7b4a5f17a99b7",
-    "value": "PROTECCIÓN CON PERSPECTIVA",
+    "key": "d4528c38f0357e3dce571992",
+    "value": "Personas y hogar",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "8775cbcb7cbc4408b339c64e",
-    "value": "DESLIZA PARA DESCUBRIR",
+    "key": "009ab28fee181f8095648690",
+    "value": "Empresas",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "c8f0069c760b22944c519e55",
-    "value": "Bear Insurance Broker",
+    "key": "c375ac58c00fd2c960dcb61b",
+    "value": "Autos y flotillas",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "f7079d8b6ae55226d88ffb3d",
-    "value": "Nuestra oferta de valor radica en la puntual asesoría y asistencia en la administración de riesgos. Dichos servicio se brinda a través de un equipo especializado y de amplia experiencia dentro del sector asegurador.",
+    "key": "5f5d039f481264932f88a7af",
+    "value": "¿Qué quieres proteger?",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "4f468be4189714766c3055d1",
-    "value": "COMPARATIVO DE OFERTA",
+    "key": "99e340d54b43548f295377ce",
+    "value": "Seguro médico",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "d6cebfb6d99b983fc6bf5d36",
-    "value": "El área comercial se encargará de presentarte las mejores opciones del mercado asegurador y sus diferenciadores. Nosotros te asesoramos ¡Tú eliges!",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "4cbd8896ea5aac0e7d09c7ee",
-    "value": "ATENCIÓN EN SINIESTROS",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "cc612c8915fa4cb4bac4b659",
-    "value": "Brindamos asesoría y gestión a los siniestros de nuestros asegurados, encargandonos de que se cumpla lo contratado en cada póliza.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "cef8afba597ba75cb852e182",
-    "value": "ANÁLISIS DE RIESGO",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "76125c1ac4a70d3c8ff68902",
-    "value": "Nuestro equipo esta conformado por técnicos Especialistas de amplia experiencia en el sector, encargados de colocar de manera óptima cada riesgo.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "a302f7e09c88927e16bea0b4",
-    "value": "SURA",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "511b2e940b93a2f88bcfc765",
-    "value": "Protector de capital privado",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "332cff9a210dc24a09d18c0c",
-    "value": "Esta póliza de seguro de protección de datos y seguridad informática ofrece una amplia cobertura frente a riesgos relacionados con la vulneración de datos personales y corporativos, sanciones legales y pérdida de ingresos por incidentes de seguridad informática. Aquí se destacan los puntos clave de cobertura:.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "b808bffe6e242d45b970c0ab",
-    "value": "Leer más",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "fdd3a48facb65f2c9492d36a",
-    "value": "Derivado del aumento de las demandas contra los Fondos de Capital Privado en los últimos 5 años, hemos creado un seguro cuyo propósito es cubrir la responsabilidad de la administración, servicios profesionales, prácticas laborales, reclamos bursátiles, obligaciones fiduciarias y gestión de las empresas de portafolio y estrategia de salida.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "4a87aff663bbda70e0a0f915",
-    "value": "COLECTIVIDADES DE BENEFICIOS PARA EMPLEADOS",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "efcf28fe58b1a01e4d3bad24",
-    "value": "Son planes diseñados a la medida de las necesidades y expectativas de nuestros asegurados. El objetivo es proteger a los empleados de empresas, miembros de sindicatos, instituciones o uniones de trabajadores, estos seguros se pueden adaptar a las necesidades particulares de cada grupo o colectividad.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "61f2566ad382fc6da02b070a",
-    "value": "Este tipo de planes incluyen seguros de vida, de gastos médicos menores y/o mayores, de accidentes personales, así como membresias de salud, asistencia o entretenimiento.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "19991c64ddacdaf8c08a3670",
-    "value": "Al contratar este tipo de seguros de grupo para todos los colaboradores, se obtienen mejores costos e incluso beneficios fiscales para la empresa.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "13462ecf65f036d20b6f7206",
-    "value": "Cuida del capital humano, nosotros te ayudamos.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "a2c3f1acbbbcb60ef445e738",
-    "value": "Mejor seguro personal",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "b751f92102c26209f67f141a",
-    "value": "Aseguramos lo que mas amas, Seguros para ti, tu familia y patrimonio.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "8e3215e3dafaed65440563ca",
-    "value": "Seguro de auto y moto",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "99d9d5b0d629887596ac8021",
-    "value": "Con la extensa oferta que Bull&amp;Bear Insurance tiene para tí, podrás elegir desde el páquete más básico de daños a",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "52f2175fd862c18df17e37a9",
-    "value": "Seguro Médico",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "73f9e2e029fe3b6c1b4ae1fc",
-    "value": "Tienen como finalidad resguardar la economía familiar ante una emergencia médica. Contando con un seguro quedarán cubiertos todos los gastos",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "d74b2937b193da538ec129d8",
-    "value": "Seguro de hogar",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "546f8b2b792fdcdde6fa2768",
-    "value": "Protege tu hogar de manera íntegra, desde su estructura hasta sus contenidos ante cualquier circunstancia: robo, accidente, catástrofe natural, incendio,",
+    "key": "ebc0b048cd0acc8d4bc8be0d",
+    "value": "Soluciones para resguardar la economía familiar ante una emergencia médica.",
     "section": "Inicio",
     "page": "/"
   },
@@ -396,38 +240,26 @@
     "page": "/"
   },
   {
-    "key": "4807ef264e7080494304171d",
-    "value": "Los seguros de vida, están diseñados para proteger a las familias ante algún evento imprevisto que pueda impactar significativamente la",
+    "key": "1452c1010d431c62614e5990",
+    "value": "Protección para la economía familiar ante eventos imprevistos.",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "917b59b078472e8b86420b70",
-    "value": "¡Solicita tu seguro hoy mismo!",
+    "key": "d74b2937b193da538ec129d8",
+    "value": "Seguro de hogar",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "9f1ba9a374ea316f1df6bc5a",
-    "value": "Mejor seguro empresarial",
+    "key": "1606470ba1b6f809d7db13b1",
+    "value": "Protección para el hogar, su estructura y sus contenidos.",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "bcecd5f7b978bba68cc184e2",
-    "value": "Protegemos tu negocio, aseguramos tu tranquilidad y la de tus empleados.",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "ae4af52591b1506e4a8da545",
-    "value": "Beneficios para empleados",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "7b8c6d220947ee175ffa623d",
-    "value": "Son planes diseñados a la medida de las necesidades y expectativas de nuestros asegurados.",
+    "key": "40e2bec72cee7db338c06310",
+    "value": "Seguros de gastos médicos mayores, vida y accidentes personales.",
     "section": "Inicio",
     "page": "/"
   },
@@ -438,32 +270,26 @@
     "page": "/"
   },
   {
-    "key": "7c7fcff48a051bbe43f94c19",
-    "value": "Sabemos que las necesidades de protección de cada negocio dependen de su tamaño, actividades y riesgos a los que se",
+    "key": "390bf7adbdd7626497b4d27d",
+    "value": "Protección de negocios de acuerdo con su tamaño, actividades y riesgos.",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "58f82ec7045c493520501a2d",
-    "value": "Flotillas vehiculares",
+    "key": "ae4af52591b1506e4a8da545",
+    "value": "Beneficios para empleados",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "69306eec51688ca9c9698001",
-    "value": "Te ayudaremos a conformar el mejor paquete en materia de seguros para Flotillas, que te permitirán proteger los vehículos de",
+    "key": "113a71d8bbd4a808d8c29a4c",
+    "value": "Planes para empleados, sindicatos, instituciones y colectividades.",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "3e32846b14f28de260735870",
-    "value": "Transporte de mercancias",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "a23e30954ac1b3044d4febd1",
-    "value": "Sabemos que, un seguro de mercancía que cubra estos riesgos y permita a la empresa continuar desarrollando su actividad económica",
+    "key": "e0faef178bb95bab8e10781e",
+    "value": "Protección para los riesgos propios de empresas, infraestructura y proyectos.",
     "section": "Inicio",
     "page": "/"
   },
@@ -474,20 +300,200 @@
     "page": "/"
   },
   {
-    "key": "d81ac3d6fda3107c169c71bb",
-    "value": "Es un seguro completo para obras que no han sido concluidas, disponible para propietarios y/o constructores, que protege los bienes",
+    "key": "aa1f00c90be7068a092f8297",
+    "value": "Seguro para obras no concluidas, dirigido a propietarios y constructores.",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "3e096df2e8cd744fbea7bac3",
-    "value": "¿Deseas contratar un seguro? solicita información ahora mismo.",
+    "key": "636eaf710ab571391e2e1b3e",
+    "value": "Equipo de contratistas",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "bd1ffbeff7d23d82a7e0dad6",
-    "value": "¿Tiene alguna pregunta? ¡Contactanos, nos encantaría aclarar tus dudas!",
+    "key": "31a85d8741a3971396fb8de0",
+    "value": "Protección de maquinaria y equipo propio o arrendado durante proyectos y traslados.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "08b3f2d5ca39b8c9c155c561",
+    "value": "Transporte de mercancías",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "b9f84cba20a1c519e3dcba57",
+    "value": "Protección de la carga durante el transporte desde el origen hasta el destino.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "4a7a4cebecedb623731e9087",
+    "value": "Aeronaves, embarcaciones o drones",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "e92d3034d843e043d2e8222c",
+    "value": "Asesoría para la suscripción de riesgos especiales.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "8e3215e3dafaed65440563ca",
+    "value": "Seguro de auto y moto",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "581503f022aa0085f9dd4266",
+    "value": "Alternativas de cobertura para proteger tu vehículo y a sus ocupantes.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "fc84e4dba8b584a10a55d30a",
+    "value": "Automóviles",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "6a7cc525a8dc94f6eb064cf2",
+    "value": "Soluciones de protección para vehículos particulares, flotillas y distintos usos.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "58f82ec7045c493520501a2d",
+    "value": "Flotillas vehiculares",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "b45144ff679f7368dea9f684",
+    "value": "Asesoría para proteger los vehículos de tu empresa de acuerdo con su tipo y uso.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "57d3f272eb07c23f81364894",
+    "value": "Soluciones para riesgos cibernéticos, responsabilidad directiva y servicios profesionales.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "511b2e940b93a2f88bcfc765",
+    "value": "Protector de capital privado",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "32fff5443d1511d06091d058",
+    "value": "Protección de la responsabilidad de la administración y los servicios profesionales de fondos de capital privado.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "d90641ad008eb86090329ca9",
+    "value": "Responsabilidad civil",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "120b30efff6cec18927afb2d",
+    "value": "Protección para empresas y personas físicas con actividad empresarial.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "7dc44520181a8c617093d471",
+    "value": "Ciberseguridad",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "62c5ffa17134cc415f8179fc",
+    "value": "¿Qué pasaría si mañana no pudieras acceder a tus sistemas? Revisa la interrupción del negocio, la recuperación de datos y los gastos de defensa.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "3bcfd3428542155dd81a1e2d",
+    "value": "Solicitar cotización",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "b808bffe6e242d45b970c0ab",
+    "value": "Leer más",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "f7e206d8001fee99acf770d7",
+    "value": "Nuestro enfoque",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "c3f51de6f8841a86d2ac69ca",
+    "value": "Bull &amp; Bear<br><em>Insurance Broker</em>",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "981d17d8e152481da497ebc3",
+    "value": "Análisis de riesgo",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "7eb412f20dc1c2eb208fa781",
+    "value": "Identificamos contigo qué personas, bienes o actividades quieres proteger y qué riesgos te preocupan.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "ec9c3c61e6f143faccb57b28",
+    "value": "Comparación de ofertas",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "b7325a9fb74cdec7c0846155",
+    "value": "Te explicamos las diferencias entre propuestas, desde el deducible hasta los límites y las exclusiones. Tú eliges.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "97137d685f9a1f0f6cb7145c",
+    "value": "Atención en siniestros",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "334076cc68055bc99961017a",
+    "value": "Si ocurre un siniestro, te orientamos para reportarlo y damos seguimiento a la reclamación con tu aseguradora.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "c8eebc0eef80b4977d59a077",
+    "value": "Empecemos una conversación",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "a7a03da6c9c492896b54f593",
+    "value": "Cuéntanos qué necesitas proteger. Nuestro equipo atenderá tu solicitud de forma personalizada.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "c13d99d78b3c6a91e0b8c71d",
+    "value": "Oficinas",
     "section": "Inicio",
     "page": "/"
   },
@@ -510,26 +516,26 @@
     "page": "/"
   },
   {
-    "key": "f649147baeef9283f84333d1",
-    "value": "CONTACTO / 01",
+    "key": "d1c1d3d2eea6b3afa27f46f8",
+    "value": "* Obligatorio",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "90f248c795a7edff43feb0d0",
-    "value": "Enviar<br><em>solicitud.</em>",
+    "key": "0897eac87f5623aba20d99a7",
+    "value": "Solicita información",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "562bb15757a8b593d6fdc812",
-    "value": "Nombre",
+    "key": "d122fbf690855a343fbf09d6",
+    "value": "Nombre(s)",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "180be95ad7dd43d197a64e2f",
-    "value": "Apellidos",
+    "key": "f9d11031d33f6981fca16f7a",
+    "value": "Apellido(s)",
     "section": "Inicio",
     "page": "/"
   },
@@ -582,14 +588,14 @@
     "page": "/"
   },
   {
-    "key": "7de9b840523a1101360f620a",
-    "value": "He leído el",
+    "key": "7d7e8c1c1e5c009f084325d8",
+    "value": "He leído",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "a5e279f2e111707a7f09c3d9",
-    "value": "aviso de privacidad",
+    "key": "c1276b905cf63cac4f67046e",
+    "value": "el aviso de privacidad",
     "section": "Inicio",
     "page": "/"
   },
@@ -612,32 +618,56 @@
     "page": "/"
   },
   {
+    "key": "a3f351ce05807683563d4389",
+    "value": "Preguntas frecuentes",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "53a745aff826f5f504b87c6e",
+    "value": "¿Cómo elegir la cobertura adecuada?",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "f40a182b3515ca7a33610d3e",
+    "value": "El primer paso es identificar los riesgos más relevantes para tu situación. A partir de ahí, un asesor puede revisar alternativas y explicar sus coberturas, exclusiones y condiciones.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "39b06dea56c4d6a31aa16a61",
+    "value": "¿Puedo solicitar una revisión de mis seguros actuales?",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "5fca3065f76f471a0aa3b57e",
+    "value": "Sí. Puedes plantear tus necesidades y solicitar una revisión de coberturas, sumas aseguradas y condiciones de las pólizas existentes.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "775de29fdb7ac91d8dc9b943",
+    "value": "¿Qué sucede cuando necesito usar mi seguro?",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "d77945032fcb5371350a81a2",
+    "value": "Cada producto y aseguradora tiene procesos específicos. Es importante conocerlos de antemano y contar con los canales adecuados para iniciar un reporte o una reclamación.",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
     "key": "dd47f27404639b2a711afee9",
     "value": "Garantiza el bienestar de tus seres queridos",
     "section": "Inicio",
     "page": "/"
   },
   {
-    "key": "fb7a67fc32d713a96797e1e4",
-    "value": "En la vida, siempre buscamos brindar seguridad y protección a nuestros seres queridos. Los seguros de vida son una herramienta esencial para asegurar el futuro…",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "a03ce64b1ec496b3aceb5aec",
-    "value": "Leer más ↗",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
     "key": "1cdb6c55ae7ec721dc9fc32b",
     "value": "Protege a tus seres queridos hoy y siempre",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "74e3998b3dd3dece0f3a51af",
-    "value": "Los seguros de vida son una herramienta crucial para garantizar la protección financiera de tus seres queridos en caso de que algo inesperado te suceda.",
     "section": "Inicio",
     "page": "/"
   },
@@ -672,8 +702,20 @@
     "page": "/"
   },
   {
-    "key": "469453c2bdb71e91cc35e817",
-    "value": "BEAR INSURANCE BROKER",
+    "key": "a302f7e09c88927e16bea0b4",
+    "value": "SURA",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "1e73b1647343b286269d517e",
+    "value": "Zurich",
+    "section": "Inicio",
+    "page": "/"
+  },
+  {
+    "key": "4dadbbf71ba8b5b0848fc3ff",
+    "value": "Seguros Banorte",
     "section": "Inicio",
     "page": "/"
   },
@@ -696,18 +738,6 @@
     "page": "/"
   },
   {
-    "key": "ec0853a2c7e755ac310c7636",
-    "value": "Líneas financieras",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "04f58dc422f5393bfb880e66",
-    "value": "Artículos",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
     "key": "0c15fa5fceb221ea38a5ba27",
     "value": "Reclutamiento",
     "section": "Inicio",
@@ -716,12 +746,6 @@
   {
     "key": "7550ecc73e8880df25c46eb7",
     "value": "Aviso de privacidad",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "c13d99d78b3c6a91e0b8c71d",
-    "value": "Oficinas",
     "section": "Inicio",
     "page": "/"
   },
@@ -738,38 +762,14 @@
     "page": "/"
   },
   {
-    "key": "a1609666a012a0c5b250a443",
-    "value": "Bear Insurance. Todos los derechos reservados. desarrollado por Bull and Bear Technology",
-    "section": "Inicio",
-    "page": "/"
-  },
-  {
-    "key": "1c82ad55bcc086e276b82cd5",
-    "value": "Aviso de privacidad | Bull",
-    "section": "Privacidad",
-    "page": "/aviso-de-privacidad/"
-  },
-  {
-    "key": "c4ec1a8f402a017eca1ef63c",
-    "value": "Aviso de privacidad publicado por Bull & Bear Insurance Broker, fechado el 1 de enero de 2024.",
-    "section": "Privacidad",
-    "page": "/aviso-de-privacidad/"
-  },
-  {
     "key": "613ba7d80d5c2fd51cd06caf",
     "value": "Aviso de privacidad | Bull & Bear Insurance Broker",
     "section": "Privacidad",
     "page": "/aviso-de-privacidad/"
   },
   {
-    "key": "5d20cf52a925fcc68cdb22a0",
-    "value": "VISTA PREVIA · BULL",
-    "section": "Privacidad",
-    "page": "/aviso-de-privacidad/"
-  },
-  {
-    "key": "bff8ca96513a2cf0b05661d5",
-    "value": "VERSIÓN EN REVISIÓN",
+    "key": "c4ec1a8f402a017eca1ef63c",
+    "value": "Aviso de privacidad publicado por Bull & Bear Insurance Broker, fechado el 1 de enero de 2024.",
     "section": "Privacidad",
     "page": "/aviso-de-privacidad/"
   },
@@ -1158,8 +1158,8 @@
     "page": "/aviso-de-privacidad/"
   },
   {
-    "key": "711a3a29340f15c80b0bdc41",
-    "value": "Artículos | Bull",
+    "key": "9c3f5977b7007d176c9e8464",
+    "value": "Artículos | Bull & Bear Insurance Broker",
     "section": "Artículos",
     "page": "/blog/"
   },
@@ -1170,32 +1170,14 @@
     "page": "/blog/"
   },
   {
-    "key": "9c3f5977b7007d176c9e8464",
-    "value": "Artículos | Bull & Bear Insurance Broker",
-    "section": "Artículos",
-    "page": "/blog/"
-  },
-  {
     "key": "ee364c3daf0fc9e35ff2d725",
     "value": "Artículos de Bull &amp; Bear Insurance Broker sobre protección y seguros.",
     "section": "Artículos",
     "page": "/blog/"
   },
   {
-    "key": "9d06815ef130b7431e81dcb9",
-    "value": "En la vida, siempre buscamos brindar seguridad y protección a nuestros seres queridos. Los seguros de vida son una herramienta esencial para asegurar el futuro financiero de quienes más amamos, incluso en situaciones imprevistas. En este ar",
-    "section": "Artículos",
-    "page": "/blog/"
-  },
-  {
-    "key": "7e7148d154bb90401193c5b7",
-    "value": "Los seguros de vida son una herramienta crucial para garantizar la protección financiera de tus seres queridos en caso de que algo inesperado te suceda. Aunque hablar de temas como la muerte puede resultar incómodo, es esencial comprender l",
-    "section": "Artículos",
-    "page": "/blog/"
-  },
-  {
-    "key": "f88b0adf57406b9a2ba78ff7",
-    "value": "Líneas financieras | Bull",
+    "key": "75f35158fe3da046cc12efd0",
+    "value": "Líneas financieras | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/contacto-lineas-financieras/"
   },
@@ -1206,20 +1188,8 @@
     "page": "/contacto-lineas-financieras/"
   },
   {
-    "key": "75f35158fe3da046cc12efd0",
-    "value": "Líneas financieras | Bull & Bear Insurance Broker",
-    "section": "Páginas",
-    "page": "/contacto-lineas-financieras/"
-  },
-  {
     "key": "faa2f7bae52fff1b4e1ff951",
     "value": "Solicita información sobre Cyber Insurance, capital privado, D&amp;O, Crime y responsabilidad civil.",
-    "section": "Páginas",
-    "page": "/contacto-lineas-financieras/"
-  },
-  {
-    "key": "0897eac87f5623aba20d99a7",
-    "value": "Solicita información",
     "section": "Páginas",
     "page": "/contacto-lineas-financieras/"
   },
@@ -1254,8 +1224,8 @@
     "page": "/contacto-lineas-financieras/"
   },
   {
-    "key": "1ca402b50a3dfa87976a4b98",
-    "value": "Contacto | Bull",
+    "key": "187e7b7a5e275a6408cf1fdd",
+    "value": "Contacto | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/contacto/"
   },
@@ -1266,38 +1236,20 @@
     "page": "/contacto/"
   },
   {
-    "key": "187e7b7a5e275a6408cf1fdd",
-    "value": "Contacto | Bull & Bear Insurance Broker",
-    "section": "Páginas",
-    "page": "/contacto/"
-  },
-  {
     "key": "a4397410e57da3fb4e2ffb91",
     "value": "Conversemos sobre tus necesidades de protección. Contacta con Bull &amp; Bear Insurance Broker en Ciudad de México.",
     "section": "Páginas",
     "page": "/contacto/"
   },
   {
-    "key": "c8eebc0eef80b4977d59a077",
-    "value": "Empecemos una conversación",
+    "key": "307b390c4de800a5b32ff9e9",
+    "value": "Ver en el mapa",
     "section": "Páginas",
     "page": "/contacto/"
   },
   {
-    "key": "9ce302b1f5719354c753aeac",
-    "value": "Buscanos ↗",
-    "section": "Páginas",
-    "page": "/contacto/"
-  },
-  {
-    "key": "a7a03da6c9c492896b54f593",
-    "value": "Cuéntanos qué necesitas proteger. Nuestro equipo atenderá tu solicitud de forma personalizada.",
-    "section": "Páginas",
-    "page": "/contacto/"
-  },
-  {
-    "key": "f57c3d53213e60a3985f22e1",
-    "value": "Automóviles | Bull",
+    "key": "9742365a0c95bdb0aa7980cb",
+    "value": "Automóviles | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/formulario-automoviles/"
   },
@@ -1308,38 +1260,14 @@
     "page": "/formulario-automoviles/"
   },
   {
-    "key": "9742365a0c95bdb0aa7980cb",
-    "value": "Automóviles | Bull & Bear Insurance Broker",
-    "section": "Páginas",
-    "page": "/formulario-automoviles/"
-  },
-  {
-    "key": "fc84e4dba8b584a10a55d30a",
-    "value": "Automóviles",
-    "section": "Páginas",
-    "page": "/formulario-automoviles/"
-  },
-  {
-    "key": "9b4936b5a75598c956195cf6",
-    "value": "Cuidado de personas | Bull",
+    "key": "098dd922de5f33e27c670d41",
+    "value": "Seguros de personas | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/formulario-cuidado-de-personas/"
   },
   {
     "key": "ff528ddf55879c51c9cb686f",
     "value": "Solicita información sobre gastos médicos mayores, vida y accidentes personales.",
-    "section": "Páginas",
-    "page": "/formulario-cuidado-de-personas/"
-  },
-  {
-    "key": "2c7ba43f43ebe0d0ea0a4d23",
-    "value": "Cuidado de personas | Bull & Bear Insurance Broker",
-    "section": "Páginas",
-    "page": "/formulario-cuidado-de-personas/"
-  },
-  {
-    "key": "2152b188832870654489aedc",
-    "value": "Cuidado de personas",
     "section": "Páginas",
     "page": "/formulario-cuidado-de-personas/"
   },
@@ -1362,20 +1290,14 @@
     "page": "/formulario-cuidado-de-personas/"
   },
   {
-    "key": "1db312b25f526a57d40c94ca",
-    "value": "Daños | Bull",
+    "key": "3cc4d0944b3ad24a7f0b6955",
+    "value": "Daños | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/formulario-danos/"
   },
   {
     "key": "6c845f31fd2f1718088edbec",
     "value": "Solicita información sobre seguros para empresas, infraestructura, fabricación y otras actividades.",
-    "section": "Páginas",
-    "page": "/formulario-danos/"
-  },
-  {
-    "key": "3cc4d0944b3ad24a7f0b6955",
-    "value": "Daños | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/formulario-danos/"
   },
@@ -1434,26 +1356,14 @@
     "page": "/formulario-danos/"
   },
   {
-    "key": "1edd49328f855d96eb7bf1d7",
-    "value": "Garantiza el bienestar de tus seres queridos | Bull",
-    "section": "Artículos",
-    "page": "/protege-a-tus-seres-queridos-garantiza-su-bienestar-en-cualquier-circunstancia/"
-  },
-  {
-    "key": "d7d64985eacfe21c63127c33",
-    "value": "En la vida, siempre buscamos brindar seguridad y protección a nuestros seres queridos. Los seguros de vida son una herramienta esencial para asegurar el futuro ",
-    "section": "Artículos",
-    "page": "/protege-a-tus-seres-queridos-garantiza-su-bienestar-en-cualquier-circunstancia/"
-  },
-  {
     "key": "325fd1a38f6657c9da12696a",
     "value": "Garantiza el bienestar de tus seres queridos | Bull & Bear Insurance Broker",
     "section": "Artículos",
     "page": "/protege-a-tus-seres-queridos-garantiza-su-bienestar-en-cualquier-circunstancia/"
   },
   {
-    "key": "73a1214e3a5872f2c9efb980",
-    "value": "En la vida, siempre buscamos brindar seguridad y protección a nuestros seres queridos. Los seguros de vida son una herramienta esencial para asegurar el futuro",
+    "key": "c5fa5f4fd003f970e5781781",
+    "value": "Cómo identificar las necesidades de tu familia y comparar opciones de seguro de vida.",
     "section": "Artículos",
     "page": "/protege-a-tus-seres-queridos-garantiza-su-bienestar-en-cualquier-circunstancia/"
   },
@@ -1596,20 +1506,14 @@
     "page": "/protege-a-tus-seres-queridos-garantiza-su-bienestar-en-cualquier-circunstancia/"
   },
   {
-    "key": "48cb14acbf78175895943c39",
-    "value": "Reclutamiento | Bull",
+    "key": "8f7c5f22d7c3a8b5e1ef1d15",
+    "value": "Reclutamiento | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/reclutamiento/"
   },
   {
     "key": "1708fba7a611120f1f54b25b",
     "value": "Promotoría de seguros, equipo técnico de suscripción, apoyo administrativo, asesoría y capacitación para agentes asociados.",
-    "section": "Páginas",
-    "page": "/reclutamiento/"
-  },
-  {
-    "key": "8f7c5f22d7c3a8b5e1ef1d15",
-    "value": "Reclutamiento | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/reclutamiento/"
   },
@@ -1728,224 +1632,74 @@
     "page": "/reclutamiento/"
   },
   {
-    "key": "1a31e2cdc3f8de0565c90b96",
-    "value": "Aeronaves, embarcaciones o drones | Bull",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "e92d3034d843e043d2e8222c",
-    "value": "Asesoría para la suscripción de riesgos especiales.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
     "key": "50f16c107597e4a4e5af51f5",
     "value": "Aeronaves, embarcaciones o drones | Bull & Bear Insurance Broker",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "4a7a4cebecedb623731e9087",
-    "value": "Aeronaves, embarcaciones o drones",
+    "key": "80594624a5d11b487875bdb4",
+    "value": "Qué conviene revisar",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "67b0d1c8ae2e5f614afecd98",
-    "value": "Ahorre en su póliza de seguro",
+    "key": "9ccb33326a406acc066d30cb",
+    "value": "El uso recreativo y la actividad comercial plantean riesgos distintos. Consulta las zonas de operación, los daños al equipo y la responsabilidad frente a terceros.",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "d9fc09bd3700baf92e9f5a0e",
-    "value": "Tenemos la facultad y experiencia para suscribir riesgos especiales, ponte en contacto con nuestros asesores y protege tu patrimonio.",
+    "key": "607444c3b92d9b4ad104ccdf",
+    "value": "Aeronaves",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "78e1f0e18e91c4e1bec02368",
-    "value": "Cotiza ahora",
+    "key": "e1f3b25c794d203d6ab53c69",
+    "value": "Embarcaciones",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "1cd66bf34a700b85a161c31e",
-    "value": "Seguro de protección de datos y seguridad informática",
+    "key": "b3d30444cb710342df192acf",
+    "value": "Drones",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "96d81e4a2705c7b613c613f5",
-    "value": "Con la extensa oferta que Bull&amp;Bear Insurance tiene",
+    "key": "ec9e80bff9836169f9f0f363",
+    "value": "Las coberturas, los límites y las exclusiones dependen de la póliza contratada.",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "ff5c5dad7cd6ebe00e368e3a",
-    "value": "Cotizar ↗",
+    "key": "f2b289a76e5c56d7dd147c1c",
+    "value": "Para tu cotización",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "2fa69dc6d3be7148c621822f",
-    "value": "Te ayudaremos a conformar el mejor paquete en",
+    "key": "4d749b0dd194ed233eaa88df",
+    "value": "Indica el tipo de equipo, su uso y la zona donde opera.",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "c8a4ade2e49bdedeb3a3a9fd",
-    "value": "Son planes diseñados a la medida de las",
+    "key": "3a0c6dc7ea41915e91a8f7af",
+    "value": "Otros seguros",
     "section": "Servicios",
     "page": "/service/aeronaves-embarcaciones-o-drones-2/"
   },
   {
-    "key": "9f6e2a8dfa906dbaccb02436",
-    "value": "¡Necesita ayuda!",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "9021c3cdb964b417589d1a38",
-    "value": "Respaldados por:",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "656c67325b48f9dcf7bbf560",
-    "value": "¿Qué seguro es el adecuado para ti?",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "40e2bec72cee7db338c06310",
-    "value": "Seguros de gastos médicos mayores, vida y accidentes personales.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "e0faef178bb95bab8e10781e",
-    "value": "Protección para los riesgos propios de empresas, infraestructura y proyectos.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "6a7cc525a8dc94f6eb064cf2",
-    "value": "Soluciones de protección para vehículos particulares, flotillas y distintos usos.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "57d3f272eb07c23f81364894",
-    "value": "Soluciones para riesgos cibernéticos, responsabilidad directiva y servicios profesionales.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "32fff5443d1511d06091d058",
-    "value": "Protección de la responsabilidad de la administración y los servicios profesionales de fondos de capital privado.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "aa1f00c90be7068a092f8297",
-    "value": "Seguro para obras no concluidas, dirigido a propietarios y constructores.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "08b3f2d5ca39b8c9c155c561",
-    "value": "Transporte de mercancías",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "b9f84cba20a1c519e3dcba57",
-    "value": "Protección de la carga durante el transporte desde el origen hasta el destino.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "b45144ff679f7368dea9f684",
-    "value": "Asesoría para proteger los vehículos de tu empresa de acuerdo con su tipo y uso.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "390bf7adbdd7626497b4d27d",
-    "value": "Protección de negocios de acuerdo con su tamaño, actividades y riesgos.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "113a71d8bbd4a808d8c29a4c",
-    "value": "Planes para empleados, sindicatos, instituciones y colectividades.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "1452c1010d431c62614e5990",
-    "value": "Protección para la economía familiar ante eventos imprevistos.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "1606470ba1b6f809d7db13b1",
-    "value": "Protección para el hogar, su estructura y sus contenidos.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "99e340d54b43548f295377ce",
-    "value": "Seguro médico",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "ebc0b048cd0acc8d4bc8be0d",
-    "value": "Soluciones para resguardar la economía familiar ante una emergencia médica.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "581503f022aa0085f9dd4266",
-    "value": "Alternativas de cobertura para proteger tu vehículo y a sus ocupantes.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "d90641ad008eb86090329ca9",
-    "value": "Responsabilidad civil",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "120b30efff6cec18927afb2d",
-    "value": "Protección para empresas y personas físicas con actividad empresarial.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "636eaf710ab571391e2e1b3e",
-    "value": "Equipo de contratistas",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "31a85d8741a3971396fb8de0",
-    "value": "Protección de maquinaria y equipo propio o arrendado durante proyectos y traslados.",
-    "section": "Servicios",
-    "page": "/service/aeronaves-embarcaciones-o-drones-2/"
-  },
-  {
-    "key": "55bd25f77ecbe2f938d3314d",
-    "value": "Flotillas",
+    "key": "5befe1097f9d02925e75c542",
+    "value": "El uso particular, el transporte de pasajeros y el trabajo en plataformas requieren una revisión distinta. En vehículos clásicos, importados o blindados, consulta los requisitos de aceptación.",
     "section": "Servicios",
     "page": "/service/automoviles/"
   },
   {
-    "key": "da92af68b9563c5ffd1635d5",
-    "value": "Negocio enfocado a generar un parque vehicular de utilitarios de la empresa o un grupo de vehículos particulares de empleados.",
+    "key": "55bd25f77ecbe2f938d3314d",
+    "value": "Flotillas",
     "section": "Servicios",
     "page": "/service/automoviles/"
   },
@@ -1956,32 +1710,14 @@
     "page": "/service/automoviles/"
   },
   {
-    "key": "4ef611ef06f81ed269f2fc9d",
-    "value": "Protección de vehículo personal.",
+    "key": "bbf4819afd221246a2ee7be9",
+    "value": "Plataformas de transporte privado",
     "section": "Servicios",
     "page": "/service/automoviles/"
   },
   {
-    "key": "f7cb38b143627020f5782b1a",
-    "value": "plataforma",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "751f911c79dcae64b801f542",
-    "value": "Seguro para automóviles en servicio de la aplicaciones o plataformas de transporte privado.",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "f87daaeb42302966acb55c69",
-    "value": "Transporte publico",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "0ad772ea1654abe7f8a4f8dc",
-    "value": "Protección para vehículos de transporte publico.",
+    "key": "81492037f97880c794c1d133",
+    "value": "Transporte público",
     "section": "Servicios",
     "page": "/service/automoviles/"
   },
@@ -1992,68 +1728,14 @@
     "page": "/service/automoviles/"
   },
   {
-    "key": "0f4d445a987c2d0ce7af824d",
-    "value": "Protección para el vehículo con adaptaciones de blindaje y adaptaciones de protección.",
+    "key": "85c86c6fb696d8b7ddc8ad06",
+    "value": "Clásicos y antiguos",
     "section": "Servicios",
     "page": "/service/automoviles/"
   },
   {
-    "key": "18e2ebdf21bc591bdb9b1d2d",
-    "value": "Clásicos",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "ad5db1bc102e7e4a6528c890",
-    "value": "El vehículos que debe tener más de 30 años de antigüedad, estar equipado con su motor original, contar con más del 80% de sus piezas de origen y si ha de tener piezas reemplazadas, estas deben ser sustituidas por partes originales correspondientes al modelo y año del vehículo.",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "99cd6cded054a92e31cc8adb",
-    "value": "Antiguos",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "25983ad0d8b4dc833737bafc",
-    "value": "El vehículo debe tener al menos 30 años de antigüedad, al menos el 85% de sus componentes deberán ser originales y estar en perfectas condiciones.",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "7e6fd350d01578ee937d3bca",
-    "value": "Importados",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "8a6cbd38b1979e471ee859c4",
-    "value": "Son los vehículos fabricados fuera del país, los cuales pueden operar como vehículos nacionales.",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "c116ef5e98cb7a8807d411b9",
-    "value": "Fronterizo",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "401337863e4dbcde94f4f00c",
-    "value": "Son aquellos que cuentan con placas extranjeras, pero que circulan con frecuencia dentro del territorio nacional. Este tipo de vehículos suelen estar activos dentro del país y en países vecinos.",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "29577b5387593fed8d504464",
-    "value": "Legalizados",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "8e970a0115caf162682675c0",
-    "value": "Automóviles que no deben ser vehículos de lujo, deportivos ni blindados. Deben cumplir con las condiciones físico-mecánicas y de protección al medio ambiente.",
+    "key": "9880299652055fe7df3b83f5",
+    "value": "Importados, fronterizos y legalizados",
     "section": "Servicios",
     "page": "/service/automoviles/"
   },
@@ -2064,22 +1746,10 @@
     "page": "/service/automoviles/"
   },
   {
-    "key": "1de01a89f148763b91450494",
-    "value": "Vehículos de 3.5 toneladas hasta 7 toneladas.",
+    "key": "9e577367e6de08b20b5d6977",
+    "value": "Ten a mano la marca, el modelo, el año y el uso habitual del vehículo para la llamada.",
     "section": "Servicios",
     "page": "/service/automoviles/"
-  },
-  {
-    "key": "fe136671c69bf4f212cfeb34",
-    "value": "Sabemos que las necesidades de protección de cada",
-    "section": "Servicios",
-    "page": "/service/automoviles/"
-  },
-  {
-    "key": "60f7f1569350a3153dbdc198",
-    "value": "Beneficios para empleados | Bull",
-    "section": "Servicios",
-    "page": "/service/beneficios-para-empleados/"
   },
   {
     "key": "892383ade457c565e0231bea",
@@ -2088,34 +1758,28 @@
     "page": "/service/beneficios-para-empleados/"
   },
   {
-    "key": "d71be7672a45ab21942fd791",
-    "value": "Colectividades de beneficios para empleados",
+    "key": "1105fb4f642398f7b277a87d",
+    "value": "Un plan colectivo puede combinar vida, salud y accidentes. Compara quiénes pueden incorporarse, si se admiten familiares y cómo se gestionan las altas y bajas.",
     "section": "Servicios",
     "page": "/service/beneficios-para-empleados/"
   },
   {
-    "key": "1d55e77961d376ea77ea4406",
-    "value": "planes diseñados a la medida de las necesidades y expectativas de nuestros asegurados",
+    "key": "0b3806fc4bb67996fc5b6274",
+    "value": "Gastos médicos menores y mayores",
     "section": "Servicios",
     "page": "/service/beneficios-para-empleados/"
   },
   {
-    "key": "e9d569552ca1d02775d66c19",
-    "value": "Solicita tu póliza de seguro",
+    "key": "5f510cfd1e4a0dfa9d096687",
+    "value": "Membresías de salud y asistencia",
     "section": "Servicios",
     "page": "/service/beneficios-para-empleados/"
   },
   {
-    "key": "38b32073e8544fe72d2fefe4",
-    "value": "Son planes diseñados a la medida de las necesidades y expectativas de nuestros asegurados. El objetivo es proteger a los empleados de empresas, miembros de sindicatos, nstituciones o uniones de trabajadores, estos seguros se pueden adaptar a las necesidades particulares de cada grupo o colectividad. Este tipo de planes incluyen seguros de vida, de gastos médicos menores y/o mayores, de accidentes personales, así como membresías de salud, asistencia o entretenimiento.",
+    "key": "cfd801c93fe79d91b624a057",
+    "value": "Indica cuántas personas integran el grupo y qué prestaciones deseas revisar.",
     "section": "Servicios",
     "page": "/service/beneficios-para-empleados/"
-  },
-  {
-    "key": "a2da2b1692644d449f104fb2",
-    "value": "Seguro de auto y moto | Bull",
-    "section": "Servicios",
-    "page": "/service/car-insurance/"
   },
   {
     "key": "422dd1f8e22d34961a277a1e",
@@ -2124,94 +1788,76 @@
     "page": "/service/car-insurance/"
   },
   {
-    "key": "39464ebd5a521f9cd26aec88",
-    "value": "Seguro para auto &amp; moto",
+    "key": "be981a568b806b6792fed627",
+    "value": "Distingue los daños que podrías causar a terceros de los daños a tu propio vehículo. Compara los deducibles por robo y colisión y los límites de asistencia en carretera.",
     "section": "Servicios",
     "page": "/service/car-insurance/"
   },
   {
-    "key": "849f8536761629429745cab5",
-    "value": "Con la extensa oferta que Bull&amp;Bear Insurance tiene para ti, podrás elegir desde el páquete más básico",
+    "key": "ded4ce1f8cf91f6f9b8a0560",
+    "value": "Daños a terceros",
     "section": "Servicios",
     "page": "/service/car-insurance/"
   },
   {
-    "key": "31538af1fae02a51bc7b68b1",
-    "value": "Solicita tu póliza para auto",
+    "key": "9a362d9dbfa7d46bb90b21e8",
+    "value": "Robo total y parcial",
     "section": "Servicios",
     "page": "/service/car-insurance/"
   },
   {
-    "key": "f4b18ea1a0713cb85da7b804",
-    "value": "Podrás elegir desde el pAquete más básico de daños a terceros hasta el más completo, donde tú y tu vehículo quedarán protegidos ante cualquier accidente.",
+    "key": "d151b3e379618026200bf2b3",
+    "value": "Gastos médicos a ocupantes",
     "section": "Servicios",
     "page": "/service/car-insurance/"
   },
   {
-    "key": "1fa2f71e15401bd179a3ebb1",
-    "value": "Con coberturas como robo total, robo parcial, gastos médicos ocupantes, entre otras. Hasta asistencias como gruas, envío de combustible, asistencia legal y más. Conduce seguro, conduce tranquilo.",
+    "key": "74754245f2784a0d8eeeb6e0",
+    "value": "Asistencia vial y legal",
     "section": "Servicios",
     "page": "/service/car-insurance/"
   },
   {
-    "key": "1d030d042d256645b5f9383a",
-    "value": "Los seguros de vida, están diseñados para proteger",
-    "section": "Servicios",
-    "page": "/service/car-insurance/"
-  },
-  {
-    "key": "e45db264da777ba088355be9",
-    "value": "Tienen como finalidad resguardar la economía familiar ante",
-    "section": "Servicios",
-    "page": "/service/car-insurance/"
-  },
-  {
-    "key": "67948e54651eff8a19583c62",
-    "value": "Protege tu hogar de manera íntegra, desde su",
-    "section": "Servicios",
-    "page": "/service/car-insurance/"
-  },
-  {
-    "key": "902ef9ba0379954c4d159a64",
-    "value": "Seguro mascotas",
-    "section": "Servicios",
-    "page": "/service/car-insurance/"
-  },
-  {
-    "key": "55272054c00035ffafc0f679",
-    "value": "Las mascotas son parte importante de los nuevos",
-    "section": "Servicios",
-    "page": "/service/car-insurance/"
-  },
-  {
-    "key": "ba0bbf94926e691ed088950b",
-    "value": "Gástos Médicos Mayores",
+    "key": "386515333bb4d21400c2909e",
+    "value": "Para un plan de grupo, distingue los gastos por enfermedad, el apoyo a la familia en caso de fallecimiento y la atención de lesiones por accidente.",
     "section": "Servicios",
     "page": "/service/cuidado-de-personas/"
   },
   {
-    "key": "c28e3b2e24e98fba88553d44",
-    "value": "Producto enfocado a cubrir enfermedades y accidentes de los trabajadores de acuerdo a las necesidades y especificaciones propias del giro de la empresa.",
+    "key": "8c1feaec834f7c34679c1f39",
+    "value": "Gastos médicos mayores",
     "section": "Servicios",
     "page": "/service/cuidado-de-personas/"
   },
   {
-    "key": "c25627ca09cad11cac1e04ec",
-    "value": "Producto enfocado a generar un respaldo económico en caso de la perdida de un pilar impresendible en la familiar.",
+    "key": "c6507f5575c98d0f58a2578b",
+    "value": "Red hospitalaria, cirugía, medicamentos y gastos a tu cargo.",
     "section": "Servicios",
     "page": "/service/cuidado-de-personas/"
   },
   {
-    "key": "ab3327ddf909aff3637f9edb",
-    "value": "aCCIDENTES PERSONALES",
+    "key": "26d201515d9e32924be94cc6",
+    "value": "Apoyo económico para los beneficiarios en caso de fallecimiento.",
     "section": "Servicios",
     "page": "/service/cuidado-de-personas/"
   },
   {
-    "key": "bc81920291c4ece016d90c38",
-    "value": "Seguro para afrontar percances comunes a la exposición de riesgos de la vida cotidiana para un grupo de empleados como: fracturas, lesiones, etc.",
+    "key": "40f3377cb595458058a87c57",
+    "value": "Atención de lesiones, como fracturas, y actividades incluidas en el plan.",
     "section": "Servicios",
     "page": "/service/cuidado-de-personas/"
+  },
+  {
+    "key": "7ba8c7628b1c6b2f2b9a5a4c",
+    "value": "Indica si buscas un plan personal o colectivo y para cuántas personas. No compartas datos médicos.",
+    "section": "Servicios",
+    "page": "/service/cuidado-de-personas/"
+  },
+  {
+    "key": "4590f79730a20ff614896f9f",
+    "value": "Un hotel depende de sus instalaciones y una fábrica, de su maquinaria. Identifica qué daños podrían detener tu operación y pregunta por los gastos durante una interrupción.",
+    "section": "Servicios",
+    "page": "/service/danos/"
   },
   {
     "key": "90608cae298c005659a58dd8",
@@ -2220,70 +1866,70 @@
     "page": "/service/danos/"
   },
   {
-    "key": "a17b16402725fb4e2ab07fe3",
-    "value": "Seguro diseñado para cubrir la exposición especifica y contante de cada compañía derivada de la propia naturaleza de su giro.",
+    "key": "1cc50622731e7e33ee15e2db",
+    "value": "Inmuebles, inventarios y continuidad de las operaciones en distintas sedes.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "a4ca70c6465087ac0ca64248",
-    "value": "Reducción de riesgos en el aparo de todo activo necesario para el buen funcionamiento y mantenimiento de la infraestructura.",
+    "key": "2df7eaa7c650b6f27e339cdc",
+    "value": "Instalaciones y equipos necesarios para mantener los servicios en funcionamiento.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "c001f57fea62fbe39f6f77ea",
-    "value": "Amparo diseñado para el aseguramiento de maquinaria especializada en la elaboración de cualquier producto de la industria, por averías accidentales robo e incluso reponiéndolas por completo entre otros.",
+    "key": "50c9967186958ebb3ba5d5b9",
+    "value": "Averías de maquinaria, robo y costos de reposición de equipos.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "2eb85a9f5fc4202e1b97c87e",
-    "value": "Producto especializado para riesgos propios de si giro, contamos con convenios exclusivos de suscripción.",
+    "key": "0273e6b706b2e1e7394ab7b2",
+    "value": "Habitaciones, áreas comunes y riesgos durante la estancia de huéspedes.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "7d4b1880b0c2e1d3809da041",
-    "value": "Cobertura especializada para asegurar el desarrollo de cada proyecto de contrición desde el día 1 hasta terminada la obra.",
+    "key": "63499d2fd3b8d9f1a346d83d",
+    "value": "Materiales, maquinaria y daños a terceros durante las etapas de obra.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "09d23acadfc9943c36928ce6",
-    "value": "Seguro especializado en cubrir los componentes principales, caso, pasajeros y RC, entre otros, para cualquier aeronave.",
+    "key": "ac700a03c2b8f680d9bc6d55",
+    "value": "Daños a la aeronave y responsabilidad ante pasajeros y terceros.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "dad448397b683bcd1cf43a65",
-    "value": "Pymes",
+    "key": "33e5135bad14ea3c5e9746b5",
+    "value": "PyMES",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "c69dffdbebd718817c34b847",
-    "value": "Protección integral para pequeñas y medianas empresas para todos sus activos.",
+    "key": "341a597e3ce5dab617929200",
+    "value": "Local, mercancías, cristales, dinero y equipo electrónico.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "d8218821c73eb1e2d50b059d",
-    "value": "Seguro especializado en embarcaciones de esparcimiento o de placer que incluye pero sin limitarse los tripulantes, cubierta, RC, etc.",
+    "key": "cea549a9aabae7c8e27f74d3",
+    "value": "Casco, tripulación y responsabilidad en embarcaciones de recreo.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "3e170b783c8e9ac582e01623",
-    "value": "Protección que genera un respaldo económico en cualquier tipo de trasporte terrestre, marítimo o aéreo por robo, carga y de carga, RC, entre otros.",
+    "key": "4945ccb128c9998627b44275",
+    "value": "Robo o daños a la mercancía en tránsito y durante la carga y descarga.",
     "section": "Servicios",
     "page": "/service/danos/"
   },
   {
-    "key": "b1c324ddc937ac46013b7abb",
-    "value": "Equipo de contratistas | Bull",
+    "key": "107635b98cc293442b381139",
+    "value": "Describe tu actividad, el número de ubicaciones y los bienes esenciales para operar.",
     "section": "Servicios",
-    "page": "/service/equipo-de-contratistas/"
+    "page": "/service/danos/"
   },
   {
     "key": "66b21abcc502c09f5b8f0298",
@@ -2292,40 +1938,28 @@
     "page": "/service/equipo-de-contratistas/"
   },
   {
-    "key": "bc3c306786b6ecd69dba9af7",
-    "value": "entendemos los riesgos a los que estas expuesto",
+    "key": "18eedcc33e9b92372a8dd81b",
+    "value": "Revisa cómo se trata la maquinaria propia y la arrendada durante el montaje, el trabajo en obra y el traslado entre proyectos.",
     "section": "Servicios",
     "page": "/service/equipo-de-contratistas/"
   },
   {
-    "key": "1e6e21b6554a264662eb27bd",
-    "value": "Nuestro seguro está especialmente diseñado para protegerte y darte soporte en situaciones de riesgo en las que tus maquinarias y equipos, por su uso y movilidad frecuente, están expuestos a diversos peligros en el entorno laboral.",
+    "key": "f2c0bd60d9be26ababedd244",
+    "value": "Construcción y montaje",
     "section": "Servicios",
     "page": "/service/equipo-de-contratistas/"
   },
   {
-    "key": "5782562868f2ee7069ed87d9",
-    "value": "Es muy importante asegurar el equipo de contratistas y equipo pesado, no importa si es propio o arrendado. Contamos con las coberturas para protegerlos de los riesgos a los que estan expuestos durante un proyecto de construcción, montaje de maquinaria, incluso durante su traslado.",
+    "key": "e03ac546073ac157b83113ad",
+    "value": "Traslado de equipo",
     "section": "Servicios",
     "page": "/service/equipo-de-contratistas/"
   },
   {
-    "key": "0e0718736304da91b01b4586",
-    "value": "Nuestro equipo de profesionales te asesorará para conocer mejor todas las coberturas disponibles.",
+    "key": "6a6e7ff43cfa0763ef6a191b",
+    "value": "Describe las máquinas, su antigüedad y si se utilizan en una sola obra o en varias.",
     "section": "Servicios",
     "page": "/service/equipo-de-contratistas/"
-  },
-  {
-    "key": "6d91872f3bc1d46d00201c8a",
-    "value": "Es muy importante asegurar el equipo de contratistas",
-    "section": "Servicios",
-    "page": "/service/equipo-de-contratistas/"
-  },
-  {
-    "key": "14d5d09cbdcbd01c128fa864",
-    "value": "Flotillas vehiculares | Bull",
-    "section": "Servicios",
-    "page": "/service/flotillas-vehiculares/"
   },
   {
     "key": "ad8044fb9a09ef2310b0d2de",
@@ -2334,100 +1968,106 @@
     "page": "/service/flotillas-vehiculares/"
   },
   {
-    "key": "d5b5258b594918dff4e35587",
-    "value": "Aseguramos la movilidad de empresa",
+    "key": "4f3a5419e4fa4c1cc3eda789",
+    "value": "Separa los vehículos de reparto, los de uso ejecutivo y los de carga. Compara el deducible por unidad y revisa la responsabilidad por daños ocasionados por la carga.",
     "section": "Servicios",
     "page": "/service/flotillas-vehiculares/"
   },
   {
-    "key": "9981d5b56415260d5a5cfacd",
-    "value": "Te ayudaremos a conformar el mejor paquete en materia de seguros.",
+    "key": "78b758f7858138aee956f8dd",
+    "value": "Daños materiales",
     "section": "Servicios",
     "page": "/service/flotillas-vehiculares/"
   },
   {
-    "key": "bf8133858dbea6b33f52a36c",
-    "value": "Solicita tuu póliza de seguro",
+    "key": "8a1ffb41cfc0b34028b5a383",
+    "value": "Robo total",
     "section": "Servicios",
     "page": "/service/flotillas-vehiculares/"
   },
   {
-    "key": "61532fffa870d61a1216581b",
-    "value": "Te ayudaremos a conformar el mejor paquete en materia de seguros para Flotillas, que te permitirán proteger los vehículos de tu empresa contra daños materiales, robo total, responsabilidad civil de la unidad o de la carga, gastos médicos a ocupantes así como protección legal",
+    "key": "4d821d91fbc79015777c9588",
+    "value": "Protección legal",
     "section": "Servicios",
     "page": "/service/flotillas-vehiculares/"
   },
   {
-    "key": "9f1b805e2e7fa77310be3fac",
-    "value": "Podrás asegurar todos tus vehículos de diferentes tipos y usos, podemos constituir una flotilla a partir de 5 vehículos y así gozar de una tarifa y beneficios preferenciales.",
+    "key": "c1dc8381b65f8aaf94d07d10",
+    "value": "Prepara un recuento de las unidades por tipo, año y uso para comentarlo con el asesor.",
     "section": "Servicios",
     "page": "/service/flotillas-vehiculares/"
   },
   {
-    "key": "7f7ca766f01f9f8b4161cf57",
-    "value": "Contamos con los mejores convenios y productos del mercado así como equipo técnico para la suscripción, emisión y resolución de siniestros.",
+    "key": "f413269bb3d174945a32dbc2",
+    "value": "Una filtración de datos puede detener las ventas. Una decisión del consejo puede generar una reclamación contra sus integrantes. Revisa por separado los gastos de respuesta, defensa y recuperación.",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "b6973590d7ce0ace199f7a8a",
-    "value": "Cyber Insurance (Protección de datos)",
+    "key": "06751a7b2c246129db1ba7da",
+    "value": "Cyber Insurance — Protección de datos",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "1ca3555c85f8a51194df1dcc",
-    "value": "Producto especializado en la prevención y reparación de afecciones que incluye pero sin limitarse la seguridad de datos (Virus, robo de código de acceso, violación, modificación de datos, etc.), Interrupción de negocio, gastos de defensa, extorción en la web e interrupción de negocio.",
+    "key": "f90acb5d914a078f9a1e3310",
+    "value": "Filtraciones de datos, extorsión digital e interrupción de sistemas.",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "2a2895320266f300996640ac",
-    "value": "instituciones de capital privado",
+    "key": "4cf0d8e02b35803c305c27d3",
+    "value": "Instituciones de capital privado",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "5c1988da91aad5cbd91bf3cb",
-    "value": "D&amp;O (Consejeros y Directivos)",
+    "key": "6b7c9d58d13b81c990c36ae1",
+    "value": "Gestión de fondos, obligaciones fiduciarias y operaciones de salida.",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "2ae9f92fbbb3c9acc1ac5db8",
-    "value": "La protección tiene como objetivo garantizar la tranquilidad de los consejeros y directivos de una empresa, protegiendo su patrimonio de riesgos inherentes en la toma de decisiones.",
+    "key": "b5c91cbd133d4ac0ccbbf7fa",
+    "value": "D&O — Consejeros y directivos",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "51a9b8d2473f1dbdce6361b3",
-    "value": "Crime (Fraude Corporativo)",
+    "key": "23bb3c9e2f9f766e3d32c0e2",
+    "value": "Reclamaciones por decisiones tomadas en el ejercicio del cargo.",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "3d900560df6f371f49af3904",
-    "value": "Seguro enfocado a cubrir cualquier acto deshonesto, con la intensión manifiesta de causar una pérdida u obtener lucro financiero en beneficio del quien lo comete.",
+    "key": "27a81cc94ebc999b44c740ce",
+    "value": "Crime — Fraude corporativo",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "dc46c84f7c215520efe56f99",
-    "value": "responsabilidad Civil Profesional",
+    "key": "7700c1c1b4f528d2d5d284c6",
+    "value": "Pérdidas económicas por actos deshonestos dentro de la organización.",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "0da6abbd7f8ddfe393059560",
-    "value": "El seguro te protege contra reclamos de terceros, derivado de algún error u omisión cometido en la prestación de tus servicios profesionales. Entre estas coberturas se incluyen pero sin limitarse: gastos de defensa, pérdida de documentos, infidelidad de empleados, propiedad intelectual, difamación, etc.",
+    "key": "7c9a34608575383fbcaa1c6a",
+    "value": "Responsabilidad civil profesional",
     "section": "Servicios",
     "page": "/service/lineas-financieras/"
   },
   {
-    "key": "8471caf2df54464bc2668701",
-    "value": "Obra civil | Bull",
+    "key": "8a616ca47443573291e8c45f",
+    "value": "Reclamaciones de clientes por errores u omisiones al prestar un servicio.",
     "section": "Servicios",
-    "page": "/service/obra-civil/"
+    "page": "/service/lineas-financieras/"
+  },
+  {
+    "key": "9e800747ce2cb2cb7481c1d2",
+    "value": "Indica el giro de la empresa y el riesgo que te preocupa. Evita compartir información confidencial.",
+    "section": "Servicios",
+    "page": "/service/lineas-financieras/"
   },
   {
     "key": "62dbb6fbf7d2c3311a08c3b2",
@@ -2436,40 +2076,34 @@
     "page": "/service/obra-civil/"
   },
   {
-    "key": "4f1caf84e10adb5fee7bbfb1",
-    "value": "Encuentra el seguro adecuado",
+    "key": "a328f6965eea778cc0e73720",
+    "value": "Desde el traslado de materiales hasta la entrega de la obra, cada etapa tiene riesgos distintos. Aclara qué le corresponde asegurar al propietario y qué le corresponde al contratista.",
     "section": "Servicios",
     "page": "/service/obra-civil/"
   },
   {
-    "key": "1c4bb42845598dc0497f040b",
-    "value": "Es un seguro completo para obras que no han sido concluidas, disponible para propietarios y/o constructores",
+    "key": "1b7b3c39fe080440604d4ba8",
+    "value": "Bienes y actividades de la obra civil",
     "section": "Servicios",
     "page": "/service/obra-civil/"
   },
   {
-    "key": "d76ff0ae37bf2e45ae8ed33a",
-    "value": "Es un seguro completo para obras que no han sido concluidas, disponible para propietarios y/o constructores, que protege los bienes y actividades necesarias para llevar a cabo una obra civil en cada una de sus etapas, ante daños causados por fundición, uso de materiales defectuosos y defectos de mano de obra ocurridos en el taller del fabricante, incluido el traslado de recursos del lugar de resguardo hasta el lugar de la obra, siendo está realizada por contratistas generales que realicen el trabajo en su totalidad para el dueño, por cuenta propia o por subcontratación, además cuenta con una amplia variedad de coberturas con las cuales brindar respaldo al equipo y maquinaria, responsabilidad civil por daños a terceros, gastos adicionales por concepto de horas extra de trabajo, riesgos de diseño y mantenimiento entre otros.",
+    "key": "a31c02a9ece9497a561b3fd4",
+    "value": "Equipo y maquinaria",
     "section": "Servicios",
     "page": "/service/obra-civil/"
   },
   {
-    "key": "50d8067680d70d81c6fb9c10",
-    "value": "Nuestros expertos en riesgos te podrán brindar una asesoría completa, evaluando tu riesgo y ayudándote a asegurarlo con la mejor oferta del mercado, garantizando una justa relación costo/protección.",
+    "key": "771e1bf7629c98a1d6e43d90",
+    "value": "Responsabilidad civil por daños a terceros",
     "section": "Servicios",
     "page": "/service/obra-civil/"
   },
   {
-    "key": "3688780474cb58b3d934c9a9",
-    "value": "Es un seguro completo para obras que no",
+    "key": "b9459076cf315f7ae816b0d1",
+    "value": "Indica el tipo de obra, la etapa actual y las fechas previstas de inicio y entrega.",
     "section": "Servicios",
     "page": "/service/obra-civil/"
-  },
-  {
-    "key": "e79955ea49d8fb529dc0e316",
-    "value": "Paquetes empresariales y PyMES | Bull",
-    "section": "Servicios",
-    "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
     "key": "6ef959980d39d06b4efc9c1d",
@@ -2478,40 +2112,40 @@
     "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
-    "key": "e12786ac46904121833a7656",
-    "value": "Protegemos tu negocio",
+    "key": "dc174a02b7a96711cc1b8708",
+    "value": "Si una fuga de agua dañara tu local, ¿qué tendrías que reponer para volver a abrir? Revisa por separado el inmueble, el inventario, los equipos y la pérdida de ingresos.",
     "section": "Servicios",
     "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
-    "key": "fc0603457ac515f3d269c22b",
-    "value": "Sabemos que las necesidades de protección de cada negocio.",
+    "key": "3112466fdca0c3d649905597",
+    "value": "Incendio y riesgos naturales",
     "section": "Servicios",
     "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
-    "key": "3218f196ce658c7ed263d674",
-    "value": "Sabemos que las necesidades de protección de cada negocio dependen de su tamaño, actividades y riesgos a los que se encuentra expuesto, por ello, contamos con una oferta diferenciada para cada tipo de negocio.",
+    "key": "a4d2ebf1f58ac0d697f12774",
+    "value": "Dinero y valores",
     "section": "Servicios",
     "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
-    "key": "e13f4cfe83fcdd4522375cac",
-    "value": "Queremos ayudarte a proteger a Grandes, Pequeñas y Medianas Empresas (PYMES) porque sabemos el esfuerzo que supone crear y mantener un negocio. De manera enunciativa más no limitativa, estos son algunos de los riesgos que podemos asegurar:",
+    "key": "5dde1c8d132b88ee8de105f4",
+    "value": "Robo de mercancías",
     "section": "Servicios",
     "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
-    "key": "746a35d37f04e425e07cb043",
-    "value": "Incendio, terremoto y erupción volcánica, fenómenos hidrometeorologicos, pérdidas consecuenciales, responsabilidad civil, dinero y valores, robo de mercancías, cristales, anuncios, rotura de maquinaria, calderas y equipo a presión, equipo electrónico y equipo electrónico móvil y más. Acercate a nuestros expertos y protege tu patrimonio.",
+    "key": "eb6b53ac0d12c265d035e3c5",
+    "value": "Maquinaria y equipo electrónico",
     "section": "Servicios",
     "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
-    "key": "06633dfeb0e23b47e3b9c344",
-    "value": "Protector de capital privado | Bull",
+    "key": "f97130ddf526ccb5644f0c1c",
+    "value": "Describe tu negocio, el tipo de local y los equipos o mercancías que quieres proteger.",
     "section": "Servicios",
-    "page": "/service/protector-de-capital-privado/"
+    "page": "/service/paquetes-empresariales-y-pymes/"
   },
   {
     "key": "265b1993dfa9566e9b0374fb",
@@ -2520,46 +2154,64 @@
     "page": "/service/protector-de-capital-privado/"
   },
   {
-    "key": "6a1c3972d7a6fa7146d25b45",
-    "value": "PRIVATE EQUITY PROTECTOR",
+    "key": "d08cec946e8c426ae4e1dc55",
+    "value": "Distingue las responsabilidades del fondo, la administradora y los consejeros de las empresas del portafolio. Consulta quién figura como asegurado y desde qué fecha se consideran los actos de gestión.",
     "section": "Servicios",
     "page": "/service/protector-de-capital-privado/"
   },
   {
-    "key": "62dded91bb8e1357bf725f98",
-    "value": "Daños a la reputación Sujeto a los límites de responsabilidad, la aseguradora pagará los gastos en que se incurra para producir campañas que limpien la imagen del asegurado para mitigar los daños de imagen causados por el incidente.",
+    "key": "a319093dbeecccd1cf9b97dc",
+    "value": "Responsabilidad de la administración",
     "section": "Servicios",
     "page": "/service/protector-de-capital-privado/"
   },
   {
-    "key": "ddffe8ccb003e1cb1fd84df1",
-    "value": "El reclamo debe ser directamente a una persona, director o funcionario NO en contra de la empresa, en virtud de que la responsabilidad deriva de la toma de decisiones.",
+    "key": "1c5a03643a69566165229b8e",
+    "value": "Servicios profesionales",
     "section": "Servicios",
     "page": "/service/protector-de-capital-privado/"
   },
   {
-    "key": "654d8686a02059c1b4975ef6",
-    "value": "Cualquier acto, error u omisión en el desempeño de Servicios de Asesoría de Inversión, ya sean reales o supuestos, cometidos posteriormente a la Fecha de Retroactividad por: (a) cualquier Asegurado; o (b) cualquier otra persona por quien la Sociedad fuera legalmente responsable.",
+    "key": "c8b86570d16aeeeef280275c",
+    "value": "Prácticas laborales",
     "section": "Servicios",
     "page": "/service/protector-de-capital-privado/"
   },
   {
-    "key": "c2bdd31634ee0661e6c32f20",
-    "value": "Descarge nuestro brochure Descubrirá información detallada sobre nuestras soluciones…",
+    "key": "79b0dccbabbc7b506113a6cd",
+    "value": "Reclamos bursátiles",
     "section": "Servicios",
     "page": "/service/protector-de-capital-privado/"
   },
   {
-    "key": "9b5b063c01b03ccb573ef07c",
-    "value": "Descargar brochure",
+    "key": "2dc45c2e1ca6a20f759565dc",
+    "value": "Obligaciones fiduciarias",
     "section": "Servicios",
     "page": "/service/protector-de-capital-privado/"
   },
   {
-    "key": "62172c353699b0ff213550ab",
-    "value": "Responsabilidad civil | Bull",
+    "key": "bd9248efbd75bc3ee628540d",
+    "value": "Gestión de empresas de portafolio y estrategia de salida",
     "section": "Servicios",
-    "page": "/service/responsabilidad-civil-2/"
+    "page": "/service/protector-de-capital-privado/"
+  },
+  {
+    "key": "e7ebf9039e5fabac9326d18d",
+    "value": "Descargar presentación",
+    "section": "Servicios",
+    "page": "/service/protector-de-capital-privado/"
+  },
+  {
+    "key": "da59ccc151bc113e9c284fcc",
+    "value": "PDF ↓",
+    "section": "Servicios",
+    "page": "/service/protector-de-capital-privado/"
+  },
+  {
+    "key": "7f683cfc8b1d217af5d1df5f",
+    "value": "Resume la estrategia del fondo y las funciones que desempeña el equipo en las empresas participadas.",
+    "section": "Servicios",
+    "page": "/service/protector-de-capital-privado/"
   },
   {
     "key": "da5441dda62ef1b83d8dae64",
@@ -2568,52 +2220,40 @@
     "page": "/service/responsabilidad-civil-2/"
   },
   {
-    "key": "1e887d95a25d1306eb5eabb7",
-    "value": "Productos innovadores para tu empresa",
+    "key": "171ebbb58a6350b2a85c7882",
+    "value": "Un daño a un tercero en tus instalaciones y una reclamación por un error profesional son situaciones distintas. Describe tu actividad para revisar qué tipo de responsabilidad corresponde.",
     "section": "Servicios",
     "page": "/service/responsabilidad-civil-2/"
   },
   {
-    "key": "5c75435c30f2d6a6d03e242b",
-    "value": "adecuados para la protección de empresas y personas físicas con actividad empresarial.",
+    "key": "c663e1d0629389261da67def",
+    "value": "Actos fraudulentos",
     "section": "Servicios",
     "page": "/service/responsabilidad-civil-2/"
   },
   {
-    "key": "bd76770e636bae408c92e907",
-    "value": "Actos Fraudulentos Seguro enfocado a cubrir cualquier acto deshonesto, con la intensión manifiesta de causar una pérdida u obtener lucro financiero en beneficio del que lo comete.",
+    "key": "94a647a039fd5888e9d9d4ac",
+    "value": "Consejeros y directivos",
     "section": "Servicios",
     "page": "/service/responsabilidad-civil-2/"
   },
   {
-    "key": "6a7321164f0d0e6b1f87de39",
-    "value": "Consejeros y Directivos Cubre cualquier acto, error u omisión por parte de los consejeros y funcionarios de la empresa derivados de las funciones en su calidad de Consejeros o Directores.",
+    "key": "f126ce80e0d9c92e0140e138",
+    "value": "Fondos de capital privado",
     "section": "Servicios",
     "page": "/service/responsabilidad-civil-2/"
   },
   {
-    "key": "a9bdad53b377f8b51cf9b536",
-    "value": "Fondos de Capital Privado Para satisfacer la necesidad descubrir la responsabilidad de la administración, servicios profesionales, prácticas laborales, reclamos bursátiles, obligaciones fiduciarias y gestión de las empresas de portafolio y estrategia de salida.",
+    "key": "13dc468ce7335b2433adc65f",
+    "value": "Protección de datos",
     "section": "Servicios",
     "page": "/service/responsabilidad-civil-2/"
   },
   {
-    "key": "ec5fea0746e1b64b807a3947",
-    "value": "Protección de Datos Protección de datos personales, corporativos, seguridad de datos (virus, robos de códigos de acceso, violación, modificación de datos, etc), gastos de defensa, extorsión en la web, interrupción de negocio.",
+    "key": "c69ea7efd1af6c141de84cb7",
+    "value": "Explica qué servicios prestas y qué compromisos de responsabilidad te piden tus clientes.",
     "section": "Servicios",
     "page": "/service/responsabilidad-civil-2/"
-  },
-  {
-    "key": "099d40c4e2d0e4644a553e0b",
-    "value": "Tenemos productos innovadores adecuados para la protección de empresas y personas físicas con actividad empresarial.",
-    "section": "Servicios",
-    "page": "/service/responsabilidad-civil-2/"
-  },
-  {
-    "key": "cbeaac2e76641adc52e6508a",
-    "value": "Seguro de hogar | Bull",
-    "section": "Servicios",
-    "page": "/service/seguro-de-hogar/"
   },
   {
     "key": "6fb2f909cfb6334acb335149",
@@ -2622,16 +2262,40 @@
     "page": "/service/seguro-de-hogar/"
   },
   {
-    "key": "259dc243a91adc45013e30ce",
-    "value": "Cotización",
+    "key": "a2c007d7fca568ca8eb66393",
+    "value": "Si rentas, quizá te interese proteger tus muebles y aparatos. Si eres propietario, revisa también la estructura. Pregunta cómo se valúan los daños y qué límites aplican a objetos de valor.",
     "section": "Servicios",
     "page": "/service/seguro-de-hogar/"
   },
   {
-    "key": "ad9e5a8ad5ebdfba70fb237f",
-    "value": "Seguro de vida | Bull",
+    "key": "36855eaf4b7fb213dc24fa50",
+    "value": "Estructura y contenidos",
     "section": "Servicios",
-    "page": "/service/seguro-de-vida/"
+    "page": "/service/seguro-de-hogar/"
+  },
+  {
+    "key": "0f7d46d154f5f7eb997f32eb",
+    "value": "Robo",
+    "section": "Servicios",
+    "page": "/service/seguro-de-hogar/"
+  },
+  {
+    "key": "1a9ecf78c1b179ab1dcabeeb",
+    "value": "Incendio",
+    "section": "Servicios",
+    "page": "/service/seguro-de-hogar/"
+  },
+  {
+    "key": "676a1edbb054c6374188768d",
+    "value": "Catástrofes naturales",
+    "section": "Servicios",
+    "page": "/service/seguro-de-hogar/"
+  },
+  {
+    "key": "9fc157064bc2b0976a451af1",
+    "value": "Indica si la vivienda es propia o rentada y si deseas proteger el inmueble, el contenido o ambos.",
+    "section": "Servicios",
+    "page": "/service/seguro-de-hogar/"
   },
   {
     "key": "d22fdba5cbd88cf6c4d52d10",
@@ -2640,22 +2304,34 @@
     "page": "/service/seguro-de-vida/"
   },
   {
-    "key": "fd026b9ad44dda0038b22850",
-    "value": "Prevenir el futuro de tu familia es nuestra prioridad",
+    "key": "e28cda7cb08bcc0769f19fe9",
+    "value": "Piensa en los gastos que tu familia tendría que seguir pagando si faltaras. Distingue la protección por fallecimiento de las opciones de ahorro o retiro y compara la duración de cada plan.",
     "section": "Servicios",
     "page": "/service/seguro-de-vida/"
   },
   {
-    "key": "8c2610551d12a44fb092b48d",
-    "value": "Los seguros de vida, están diseñados para proteger a las familias ante algún evento imprevisto que pueda impactar significativamente la economía, para garantizar la tranquilidad y bienestar de lo que más se ama pase lo que pase. Este tipo de seguro cuenta con diferentes enfoques, protección, ahorro y retiro. Tú decides cúal es el que mejor se adapta a tus proyectos y necesidades.",
+    "key": "a4410bb3098c485a2ee30f88",
+    "value": "Protección",
     "section": "Servicios",
     "page": "/service/seguro-de-vida/"
   },
   {
-    "key": "590a4b5aa6653d3ddbb8fa0e",
-    "value": "Seguro médico | Bull",
+    "key": "eebbc510bdfeb0a9bc295025",
+    "value": "Ahorro",
     "section": "Servicios",
-    "page": "/service/seguro-medico/"
+    "page": "/service/seguro-de-vida/"
+  },
+  {
+    "key": "e293d709c20bc9cd06e3a1b4",
+    "value": "Retiro",
+    "section": "Servicios",
+    "page": "/service/seguro-de-vida/"
+  },
+  {
+    "key": "9d2eb47c14a98904059f1ba4",
+    "value": "Comenta a quién quieres proteger y durante cuánto tiempo. No envíes nombres de beneficiarios ni datos bancarios.",
+    "section": "Servicios",
+    "page": "/service/seguro-de-vida/"
   },
   {
     "key": "ccb19f2d85ff2929f1b63e4b",
@@ -2664,34 +2340,34 @@
     "page": "/service/seguro-medico/"
   },
   {
-    "key": "3d7292d2875ff592a6c215fe",
-    "value": "Nuestra finalidad es velar por lo mas valioso",
+    "key": "41286d70386aa41e32d3301e",
+    "value": "Compara la red de hospitales, el deducible y el coaseguro. Pregunta cuánto pagarías en una hospitalización y qué periodos de espera o exclusiones contempla cada opción.",
     "section": "Servicios",
     "page": "/service/seguro-medico/"
   },
   {
-    "key": "1729ed540813e224fb654a8e",
-    "value": "Tienen como finalidad resguardar la economía familiar ante una emergencia médica.",
+    "key": "d371d3c75813e63a56556a9a",
+    "value": "Gastos médicos y quirúrgicos",
     "section": "Servicios",
     "page": "/service/seguro-medico/"
   },
   {
-    "key": "98ad321effe1e319dfa08053",
-    "value": "Contando con un seguro quedarán cubiertos todos los gastos médicos quirúrgicos, de análisis, de medicamentos, etc) requeridos por el asegurado ante un accidente o una enfermedad, incluidos los de atención por maternidad en función de la Suma Asegurada contratada.",
+    "key": "2ec5edb93b3b03ed4f5c554b",
+    "value": "Análisis y medicamentos",
     "section": "Servicios",
     "page": "/service/seguro-medico/"
   },
   {
-    "key": "38b60fab353fec25016b954b",
-    "value": "Contamos con cobertura nacional e internalcional.",
+    "key": "28c2f6cba8e1218e805edfb8",
+    "value": "Alternativas de cobertura nacional e internacional",
     "section": "Servicios",
     "page": "/service/seguro-medico/"
   },
   {
-    "key": "4231e356244065d0103dadcd",
-    "value": "Transporte de mercancías | Bull",
+    "key": "be3e01bfe9d855135087824a",
+    "value": "Indica en qué ciudad buscas atención y si necesitas cobertura individual o familiar. Omite diagnósticos y expedientes.",
     "section": "Servicios",
-    "page": "/service/transporte-de-mercancias/"
+    "page": "/service/seguro-medico/"
   },
   {
     "key": "1777f05d05057fc40c07d070",
@@ -2700,32 +2376,44 @@
     "page": "/service/transporte-de-mercancias/"
   },
   {
-    "key": "eb3e6bf56ba622b00f28ecf0",
-    "value": "Garatizamos toda tu operación",
+    "key": "bdb84d22ea0b6a36d7951b2b",
+    "value": "Sigue el recorrido de la carga desde el almacén de origen hasta la entrega. Pregunta qué ocurre durante las maniobras, las escalas y los cambios de transportista.",
     "section": "Servicios",
     "page": "/service/transporte-de-mercancias/"
   },
   {
-    "key": "30e14a9b31ddc46f934ffb43",
-    "value": "Transportar mercancías en avión, camión, tren o barco y sufrir un siniestro con daños que afectan a la carga transportada puede comprometer tu inversión y tu empresa.",
+    "key": "d060a709cb7bac1efe974143",
+    "value": "Transporte terrestre",
     "section": "Servicios",
     "page": "/service/transporte-de-mercancias/"
   },
   {
-    "key": "f0b8014b14a83a47d309ffb1",
-    "value": "Sabemos que, un seguro de mercancía que cubra estos riesgos y permita a la empresa continuar desarrollando su actividad económica tras un siniestro, te da la tranquilidad de saber que estarás siempre respaldado ante importantes pérdidas económicas. Las empresas de transporte están obligadas a responder en caso de daños en la carga en tránsito. Contratar un seguro de mercancías adicional para el transporte internacional es recomendable para proteger su mercancía. Un seguro de carga cubrirá los daños ocurridos durante el transporte desde el origen hasta el destino donde se puede incluir las maniobras de carga y descarga sea cual sea la modalidad de transporte, terrestre, marítimo o aéreo. Solicita una cotización de manera directa, compartiéndonos información como el tipo de póliza a elegir (anual a pronóstico con ajuste a final de la vigencia, anual a declaración o específica) pronóstico de ventas o embarques, mercancía y su tipo de embarque, origen y destino, medios de transporte, cobertura a elegir, límite máximo por embarque, valor para el seguro o base de evaluación, siniestralidad de los últimos 5 años.",
+    "key": "aac15f9e621d560bfca6878c",
+    "value": "Transporte marítimo",
     "section": "Servicios",
     "page": "/service/transporte-de-mercancias/"
   },
   {
-    "key": "0ca99a8dd997362fea74715e",
-    "value": "Sabemos que, un seguro de mercancía que cubra",
+    "key": "b7d2102e3d381b3e3a4e6f27",
+    "value": "Transporte aéreo",
     "section": "Servicios",
     "page": "/service/transporte-de-mercancias/"
   },
   {
-    "key": "b5dd6772baf4c86be19c3c01",
-    "value": "Sobre nosotros | Bull",
+    "key": "82771b066bf7a58651abdca9",
+    "value": "Maniobras de carga y descarga",
+    "section": "Servicios",
+    "page": "/service/transporte-de-mercancias/"
+  },
+  {
+    "key": "f703ac43e4041dce00f086d5",
+    "value": "Describe la mercancía, las rutas, los medios de transporte y la frecuencia de los envíos.",
+    "section": "Servicios",
+    "page": "/service/transporte-de-mercancias/"
+  },
+  {
+    "key": "7f46c746398fb079ed8e1d68",
+    "value": "Sobre nosotros | Bull & Bear Insurance Broker",
     "section": "Páginas",
     "page": "/sobre-nosotros/"
   },
@@ -2736,14 +2424,8 @@
     "page": "/sobre-nosotros/"
   },
   {
-    "key": "7f46c746398fb079ed8e1d68",
-    "value": "Sobre nosotros | Bull & Bear Insurance Broker",
-    "section": "Páginas",
-    "page": "/sobre-nosotros/"
-  },
-  {
-    "key": "f0e2c2711032d2cecb90b1fc",
-    "value": "En Bull and Bear Insurance Broker, cuidamos tu presente y aseguramos tu futuro",
+    "key": "88b40ca51847e4657bf1f93a",
+    "value": "Bull &amp; Bear<br>Insurance Broker",
     "section": "Páginas",
     "page": "/sobre-nosotros/"
   },
@@ -2756,36 +2438,6 @@
   {
     "key": "75fccec4359a592448da9abc",
     "value": "Contamos con cuatro principales pilares enfocados en personas físicas o morales:",
-    "section": "Páginas",
-    "page": "/sobre-nosotros/"
-  },
-  {
-    "key": "4795fa7534265b353f7c73aa",
-    "value": "¿Te gustaría saber más sobre nostros??",
-    "section": "Páginas",
-    "page": "/sobre-nosotros/"
-  },
-  {
-    "key": "e7ebf9039e5fabac9326d18d",
-    "value": "Descargar presentación",
-    "section": "Páginas",
-    "page": "/sobre-nosotros/"
-  },
-  {
-    "key": "6fc292e25ff09e22f860fe6d",
-    "value": "protegerte es nuestra prioridad",
-    "section": "Páginas",
-    "page": "/sobre-nosotros/"
-  },
-  {
-    "key": "ea649f098e06d1dd7499e99e",
-    "value": "Cuidamos tu presente,",
-    "section": "Páginas",
-    "page": "/sobre-nosotros/"
-  },
-  {
-    "key": "a19dcc2b5f18a118d052512c",
-    "value": "Aseguramos tu futuro",
     "section": "Páginas",
     "page": "/sobre-nosotros/"
   },
@@ -2862,32 +2514,14 @@
     "page": "/sobre-nosotros/"
   },
   {
-    "key": "cf448d37ada19595bc42cc1a",
-    "value": "Read more ↗",
-    "section": "Páginas",
-    "page": "/sobre-nosotros/"
-  },
-  {
-    "key": "b07fb44a2b2cc21476a36346",
-    "value": "Protege a tus seres queridos hoy y siempre | Bull",
-    "section": "Artículos",
-    "page": "/todo-lo-que-necesitas-saber-sobre-los-seguros-de-vida-protege-a-tus-seres-queridos-hoy-y-siempre/"
-  },
-  {
-    "key": "536b006113d85a90cd38cba8",
-    "value": "Los seguros de vida son una herramienta crucial para garantizar la protección financiera de tus seres queridos en caso de que algo inesperado te suceda. Aunque ",
-    "section": "Artículos",
-    "page": "/todo-lo-que-necesitas-saber-sobre-los-seguros-de-vida-protege-a-tus-seres-queridos-hoy-y-siempre/"
-  },
-  {
     "key": "aaaa90ff5c1553af964ff68a",
     "value": "Protege a tus seres queridos hoy y siempre | Bull & Bear Insurance Broker",
     "section": "Artículos",
     "page": "/todo-lo-que-necesitas-saber-sobre-los-seguros-de-vida-protege-a-tus-seres-queridos-hoy-y-siempre/"
   },
   {
-    "key": "bbe6733cc8eb168dd5c58b3d",
-    "value": "Los seguros de vida son una herramienta crucial para garantizar la protección financiera de tus seres queridos en caso de que algo inesperado te suceda. Aunque",
+    "key": "6c2381f97a679e022b58d875",
+    "value": "Qué es un seguro de vida, cómo funciona y qué conviene preguntar antes de elegirlo.",
     "section": "Artículos",
     "page": "/todo-lo-que-necesitas-saber-sobre-los-seguros-de-vida-protege-a-tus-seres-queridos-hoy-y-siempre/"
   },

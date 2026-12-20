@@ -1,10 +1,12 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
+import { portfolioImages } from './portfolio-images.mjs';
 import { scan } from './html-content.mjs';
 import { locales, localeNames, readTexts, hash, textKey } from '../cms/lib.mjs';
 
 const root = new URL('../dist/', import.meta.url).pathname;
 const inventory = new Map();
+const optimizeImages = await portfolioImages(root);
 const local = JSON.parse(await readFile(new URL('../src/data/translations.json', import.meta.url), 'utf8').catch(() => '{}'));
 const rows = await readTexts();
 // Copy authenticated CMS assets into the static deployment; credentials never reach visitors.
@@ -57,6 +59,7 @@ for (const file of htmlFiles) {
       return translated || value;
     };
     const { document } = scan(original, translate);
+    await optimizeImages(document);
     const localizedPath = localPath(path, locale);
     document.documentElement.lang = locale === 'es' ? 'es-MX' : locale;
     for (const link of document.querySelectorAll('a[href]')) {
@@ -76,7 +79,7 @@ for (const file of htmlFiles) {
       const link = document.createElement('a'); link.href = localPath(path, other); link.textContent = other.toUpperCase(); link.hreflang = other; link.lang = other; link.title = localeNames[other];
       if (locale === other) link.setAttribute('aria-current', 'page'); navigation.append(link);
     }
-    document.querySelector('.concept-bar .container')?.replaceChildren(navigation);
+    document.querySelector('[data-languages]')?.replaceWith(navigation);
     const script = document.querySelector('script[type="application/ld+json"]');
     if (script) {
       const schema = JSON.parse(script.textContent);

@@ -189,3 +189,40 @@ test('specialized original forms retain their fields and submit their selected i
   await page.unroute('**/api/contact');
  }
 });
+
+test('the directory, product guides and localized quote forms stay connected', async ({page}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  for (const group of ['empresas', 'autos', 'personas', 'finanzas']) {
+    await page.locator(`.hero-bottom a[href="#${group}"]`).click();
+    await expect(page.locator('.finder-results section:visible')).toHaveCount(1);
+    await expect(page.locator(`#${group}`)).toBeVisible();
+    await expect(page.locator('.finder-menu [aria-current]')).toHaveAttribute('href', '#' + group);
+  }
+  await page.locator('.language-switch [lang="fr"]').click();
+  await expect(page).toHaveURL(/\/fr\/#finanzas$/);
+  await page.locator('#finanzas a[href$="/service/lineas-financieras/"]').click();
+  await page.locator('.topics a[href$="?tipo=cyber"]').click();
+  await expect(page.locator('#service')).toHaveValue('cyber');
+  await page.locator('#service').selectOption('directors');
+  await page.locator('.language-switch [lang="en"]').click();
+  await expect(page.locator('#service')).toHaveValue('directors');
+  await expect(page.locator('[name="consent"]')).not.toBeChecked();
+  await page.goto('/contacto-lineas-financieras/?tipo=life');
+  await expect(page.locator('#service')).toHaveValue('');
+  await page.goto('/service/seguro-medico/');
+  await page.locator('.page-hero .button').click();
+  await expect(page.locator('#service')).toHaveValue('medical');
+  await page.locator('.language-switch [lang="fr"]').click();
+  await expect(page.locator('#service')).toHaveValue('medical');
+});
+
+test('all insurance links work even without the enhanced directory', async ({browser, baseURL}) => {
+  const page = await browser.newPage({baseURL, javaScriptEnabled: false});
+  await page.goto('/');
+  await expect(page.locator('.finder-results a:visible')).toHaveCount(services.length);
+  await page.locator('.hero-bottom a[href="#autos"]').click();
+  await page.locator('#autos a[href="/service/car-insurance/"]').click();
+  await expect(page.locator('.page-hero .button')).toHaveAttribute('href', '/formulario-automoviles/');
+  await page.close();
+});

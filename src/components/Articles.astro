@@ -1,0 +1,15 @@
+---
+import posts from '../data/posts.json';
+---
+<div class="reading-list">
+  {posts.map(post => <article>
+    <a href={`/${post.slug}/`}>
+      <img class="reading-photo" src={post.image} alt="" width="1024" height="683" loading="lazy" decoding="async" />
+      <div>
+        <time datetime={post.date.slice(0,10)}>{post.date.slice(0,10).split('-').reverse().join(' / ')}</time>
+        <h3>{post.title}</h3>
+        <span class="line-link">Leer más <span aria-hidden="true">↗</span></span>
+      </div>
+    </a>
+  </article>)}
+</div>

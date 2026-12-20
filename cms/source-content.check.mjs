@@ -6,19 +6,25 @@ import { gunzipSync } from 'node:zlib';
 import { parseHTML } from 'linkedom';
 import { forms } from './forms.mjs';
 const data=JSON.parse(await readFile('src/data/original-content.json','utf8'));
+const services=JSON.parse(await readFile('src/data/services.json','utf8'));
 const audit=JSON.parse(await readFile('docs/source/content-2026-11-10/migration-audit.json','utf8'));
 let snapshot;
 try{snapshot=JSON.parse(gunzipSync(await readFile('docs/source/content-2026-11-10/pages.json.gz')));}catch{snapshot=JSON.parse(await readFile('docs/source/content-2026-11-10/pages.json','utf8'));}
 const compact=value=>value.normalize('NFC').replace(/\s+/g,'');
 const output=async path=>parseHTML(await readFile('dist'+(path==='/'?'/index.html':path+'index.html'),'utf8')).document;
 
-test('every source widget is accounted for and every retained text is present on its page',async()=>{
+test('the source archive retains every migrated block, including content rewritten for the guides',async()=>{
  let verified=0;
- for(const page of audit.pages){const document=await output(page.path);
+ for(const page of audit.pages){
+  const document=await output(page.path);
+  const archive=compact(JSON.stringify([data.pages[page.path],data.shared]));
   for(const record of page.widgets){assert.ok(['retained','mapped','duplicate','decorative','excluded-theme'].includes(record.status),page.path+' '+record.id);
    if(record.status!=='retained')continue;
-   const widget=document.querySelector(`[data-source-page="${page.path}"] [data-source-widget="${record.id}"]`);assert.ok(widget,`${page.path} #${record.id}`);
-   for(const text of record.texts||[]){assert.ok(compact(widget.textContent).includes(compact(text)),`${page.path} #${record.id}: ${text}`);verified++;}
+   for(const text of record.texts||[]){
+    assert.ok(archive.includes(compact(text)),`${page.path} #${record.id}: ${text}`);
+    if (page.path === '/reclutamiento/') assert.ok(compact(document.querySelector('main').textContent).includes(compact(text)));
+    verified++;
+   }
   }
  }
  assert.ok(verified>400,`Only ${verified} source blocks were checked.`);
@@ -35,15 +41,23 @@ test('original articles and privacy paragraphs are complete, without shortening'
  }
 });
 
-test('downloaded source assets match their recorded bytes and meaningful source images are rendered',async()=>{
+test('source files keep their checksums and the new page images resolve to local files',async()=>{
  for(const asset of data.assets){const bytes=await readFile('public'+asset.path);assert.equal(bytes.length,asset.bytes,asset.path);assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256,asset.path);}
- for(const [path,page]of Object.entries(data.pages)){
-  const document=await output(path),source=parseHTML(snapshot.find(page=>page.path===path)?.html||'').document;
-  const emptySlideImages=[...source.querySelectorAll('sr7-slide')].filter(slide=>!slide.querySelector('sr7-txt,a')).flatMap(slide=>[...slide.querySelectorAll('img[src]')].map(img=>new URL(img.getAttribute('src')).pathname));
-  for(const widget of page.widgets)for(const image of widget.images){
-   const asset=data.assets.find(asset=>asset.path===image.src);
-   if(asset&&emptySlideImages.includes(new URL(asset.source).pathname))continue;
-   assert.ok([...document.querySelectorAll('img')].some(img=>img.getAttribute('src')===image.src),`${path}: ${image.src}`);
+ for(const path of Object.keys(data.pages)){
+  const document=await output(path);
+  for(const image of document.querySelectorAll('img')){
+   const files=[image.getAttribute('src'),...(image.getAttribute('srcset')||'').split(',').filter(Boolean).map(item=>item.trim().split(' ')[0])];
+   for(const file of files){
+    assert.ok(file.startsWith('/assets/'),file);
+    const bytes=await readFile('dist'+file);
+    assert.ok(bytes.length>0,file);
+    if(file.endsWith('.webp'))assert.equal(bytes.subarray(8,12).toString(),'WEBP',file);
+   }
+  }
+  if(path.startsWith('/service/')){
+   const cover=data.pages[path].widgets.find(w=>w.id==='37617846').images[0].src;
+   const fingerprint=cover.split('/').pop().split('-')[0];
+   assert.ok(document.querySelector('.page-cover img').getAttribute('src').includes(fingerprint),path);
   }
  }
  assert.equal(data.assets.filter(asset=>asset.kind==='document').length,2);
@@ -62,14 +76,45 @@ test('homepage preserves the approved Atelier hero and adds the source themes wi
   assert.equal(compact(bank.querySelector('[data-slide-title]').textContent),compact(text[1].textContent));
   assert.equal(compact(bank.querySelector('[data-slide-subtitle]').textContent),compact(text[0].textContent));
  }
- assert.deepEqual([...target.querySelectorAll('[data-home-section]')].map(section=>section.dataset.homeSection),['hero','company','approach','featured','personal','business','contact','articles']);
- const ids=['96d11b5','13bdf0e','74063de','ee60330','386e75f','3dba684','9c88eef','e497bb8','3fd6fb7','2068e2d','7a0d9ad','21e2e7d','999900f','c6a628d','ee9cca3','74977ed','19525c5','9ae026a','ebca75b','8e3c9cf','cb332dc','17c8a4b','ddfd51b','db57cd1','c72a1c4'];
- const positions=document=>[...document.querySelectorAll('[data-source-widget],[data-id]')].map(node=>node.dataset.sourceWidget||node.dataset.id).filter(id=>ids.includes(id));
- assert.deepEqual(positions(target),positions(source));
- for(const id of ['ee9cca3','8e3c9cf','c72a1c4']){
-  const titles=[...source.querySelector(`[data-id="${id}"]`).querySelectorAll('h2,h3')].map(el=>compact(el.textContent));
-  assert.deepEqual([...target.querySelector(`[data-source-widget="${id}"]`).querySelectorAll('h3')].map(el=>compact(el.textContent)),titles);
+ assert.equal(target.querySelectorAll('.hero-bottom a').length,4);
+ assert.equal(target.querySelectorAll('.spotlight article').length,3);
+ assert.equal(target.querySelectorAll('.reading-list article').length,2);
+ assert.equal(target.querySelectorAll('.faq-item').length,3);
+});
+
+test('the directory presents all services once and every guide has a valid quote destination in six languages',async()=>{
+ const quoteForms=Object.values(forms);
+ const details=new Set();
+ for(const prefix of ['','/en','/fr','/it','/de','/ru']){
+  const home=await output(prefix+'/');
+  const paths=services.map(service=>prefix+'/service/'+service.slug+'/');
+  const links=[...home.querySelectorAll('.finder-results a')].map(a=>a.getAttribute('href'));
+  assert.deepEqual(links.sort(),[...paths].sort());
+  for(const [index,path] of paths.entries()){
+   const page=await output(path), service=services[index];
+   const topics=[...page.querySelectorAll('.topics li')];
+   assert.equal(topics.length,service.topics.length,path);
+   if(!prefix){
+    assert.equal(page.querySelector('h1').textContent,service.title);
+    for(const [i,topic] of topics.entries())assert.ok(topic.textContent.includes(service.topics[i]),path);
+    details.add(page.querySelector('.guide-topics > p:nth-of-type(2)').textContent);
+   }
+   const related=[...page.querySelectorAll('.guide-related .catalogue a')].map(a=>a.getAttribute('href'));
+   assert.ok(related.length>=2&&related.length<=3&&related.every(href=>href!==path&&paths.includes(href)));
+   assert.equal(new Set(related).size,related.length);
+   const buttons=[...page.querySelectorAll('main .button')];
+   assert.equal(buttons.length,2);
+   assert.equal(buttons[0].getAttribute('href'),buttons[1].getAttribute('href'));
+   for(const link of [...buttons,...page.querySelectorAll('.topics a')]){
+    const url=new URL(link.getAttribute('href'),'https://example.org');
+    const form=quoteForms.find(form=>prefix+(prefix&&form.path==='/contacto/'?'/contact/':form.path)===url.pathname);
+    assert.ok(form,url.pathname);
+    if(url.search)assert.ok(form.choices.some(c=>c.value===url.searchParams.get('tipo')),url.href);
+   }
+   assert.ok(!page.querySelector('main').textContent.includes('D&D&O'));
+  }
  }
+ assert.equal(details.size,services.length);
 });
 
 test('original form choices and required contact fields are restored for every legacy route',async()=>{

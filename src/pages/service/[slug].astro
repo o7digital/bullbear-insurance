@@ -1,11 +1,46 @@
 ---
 import Page from '../../layouts/Page.astro';
+import ServiceLinks from '../../components/ServiceLinks.astro';
 import services from '../../data/services.json';
-import OriginalContent from '../../components/OriginalContent.astro';
-export function getStaticPaths() { return services.map(service => ({ params: { slug: service.slug }, props: { service } })); }
+import original from '../../data/original-content.json';
+import { groups, servicePhoto } from '../../lib/portfolio';
+import { guides } from '../../lib/guides';
+
+export function getStaticPaths() {
+  return services.map(service => ({ params: { slug: service.slug }, props: { service } }));
+}
 const { service } = Astro.props;
+const { slug, title, description, topics } = service;
+const guide = guides[slug];
+const group = groups.find(g => g.slugs.includes(slug));
+const related = group.slugs.filter(id => id !== slug).slice(0, 3);
+const brochure = original.pages[`/service/${slug}/`].widgets.flatMap(w => w.blocks).find(block => block.href?.startsWith('/documents/'));
 ---
-<Page title={service.title} description={service.description} service={service.title}>
-<OriginalContent path={`/service/${service.slug}/`} />
-<h2 id="related-solutions">¿Qué seguro es el adecuado para ti?</h2><ul class="service-links">{services.filter(s => s.slug !== service.slug).map(s => <li><a href={`/service/${s.slug}/`}>{s.title}</a><p>{s.description}</p></li>)}</ul>
+<Page title={title} description={description} service={title} photo={servicePhoto(slug)}>
+  <a slot="action" class="button button-cream" href={guide.href}>Solicitar cotización <span aria-hidden="true">↗</span></a>
+  <div class="guide">
+    <div class="guide-topics">
+      <p class="eyebrow dark">{group.title}</p>
+      <h2>Qué conviene revisar</h2>
+      <p>{guide.detail}</p>
+      <ul class="topics">
+        {topics.map((topic, i) => <li>
+          {guide.choices ? <a href={guide.choices[i].href}><span>{topic}<small>{guide.choices[i].description}</small></span><span aria-hidden="true">↗</span></a> : <span>{topic}</span>}
+        </li>)}
+      </ul>
+      {brochure && <a class="line-link" download href={brochure.href}>Descargar presentación <span>PDF ↓</span></a>}
+      <p class="policy-note">Las coberturas, los límites y las exclusiones dependen de la póliza contratada.</p>
+    </div>
+    <aside class="quote-panel">
+      <h2>Para tu cotización</h2>
+      <p>{guide.prepare}</p>
+      <a class="button" href={guide.href}>Solicitar cotización <span aria-hidden="true">↗</span></a>
+      <a class="direct-phone" href="tel:+525515100605">+52 55 1510 0605</a>
+    </aside>
+  </div>
+  <div class="guide-related">
+    <div><h2 id="related-solutions">Otros seguros</h2>
+    <a class="line-link" href={`/#${group.id}`}>Ver todos los seguros <span aria-hidden="true">↗</span></a></div>
+    <ServiceLinks slugs={related} />
+  </div>
 </Page>

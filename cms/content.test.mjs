@@ -9,3 +9,9 @@ test('HTML translation preserves formatting and ignores scripts and URLs',()=>{
  const {document,texts}=scan(input,value=>value==='Hola<br><em>mundo</em>'?'Hello<br><em>world</em>':value==='Hola'?'Hello':value);
  assert.equal(document.querySelector('h1').innerHTML,'Hello<br><em>world</em>');assert.equal(document.querySelector('a').getAttribute('href'),'/contacto/');assert.ok(!texts.some(row=>row.value.includes('private')));
 });
+
+test('translations treat text containing ampersands as a single phrase', () => {
+  const { document, texts } = scan('<html><body><span>D&amp;O — Consejeros</span></body></html>', value => value === 'D&O — Consejeros' ? 'D&O — Directors' : value);
+  assert.deepEqual(texts.map(t => t.value), ['D&O — Consejeros']);
+  assert.equal(document.querySelector('span').textContent, 'D&O — Directors');
+});

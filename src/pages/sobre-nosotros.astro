@@ -1,5 +1,25 @@
 ---
 import Page from '../layouts/Page.astro';
-import OriginalContent from '../components/OriginalContent.astro';
+import original from '../data/original-content.json';
+import { servicePhoto, groups } from '../lib/portfolio';
+const blocks = id => original.pages['/sobre-nosotros/'].widgets.find(w => w.id === id).blocks;
+const brochure = blocks('51cb5ea').find(b => b.href);
 ---
-<Page title="Sobre nosotros" description="Somos una empresa mexicana, creada con el propósito de cuidar lo más preciado que tienes: tu vida y la de tu familia."><OriginalContent path="/sobre-nosotros/" /></Page>
+<Page title="Sobre nosotros" description="Somos una empresa mexicana, creada con el propósito de cuidar lo más preciado que tienes: tu vida y la de tu familia." photo={servicePhoto('paquetes-empresariales-y-pymes')}>
+  <a slot="action" class="button button-cream" href={brochure.href} download>{brochure.text}<span aria-hidden="true">↓</span></a>
+  <div class="about-row">
+    <h2>Bull &amp; Bear<br/>Insurance Broker</h2>
+    <div>
+      <p>{blocks('c942cdb')[1].text}</p>
+      <p>{blocks('c942cdb')[2].text}</p>
+      <ul class="topics">{groups.map(g=><li><a href={`/#${g.id}`}>{g.title}<span aria-hidden="true">↗</span></a></li>)}</ul>
+    </div>
+  </div>
+  {['c5a9d10','c26e777','f69f6df'].map((id,i) => (
+    <div class="about-row">
+      <h2>{['Misión','Visión','Valores'][i]}</h2>
+      {i === 2 ? <p>{blocks(id).map((b,j)=><span>{j ? ' · ' : ''}<span>{b.text}</span></span>)}</p>
+       : <div>{blocks(id).map(b=><p>{b.text}</p>)}</div>}
+    </div>
+  ))}
+</Page>

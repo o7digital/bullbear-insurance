@@ -9,6 +9,8 @@ const meaningful = value => /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2}/.test(value
 const clean = value => value.trim();
 export function scan(html, transform = value => value) {
   const { document } = parseHTML(html);
+  // Entity references can split a phrase such as D&O into three text nodes.
+  document.normalize();
   const seen = [];
   function visit(node) {
     if (['SCRIPT', 'STYLE', 'NOSCRIPT'].includes(node.nodeName)) return;

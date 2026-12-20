@@ -1,5 +1,7 @@
 ---
 import original from '../data/original-content.json';
+import { groups, quote } from '../lib/portfolio';
+const destinations = [quote('financial', 'cyber'), quote('personal', 'medical'), quote('general', 'business')];
 const source = original.pages['/'].widgets.find(widget => widget.id === '96d11b5');
 const approvedTitle = 'Lo que importa<br/>no se deja<br/><em>al azar.</em>';
 const emphasis = ['SEGURIDAD INFORMÁTICA', 'cualquier momento', 'la de tus empleados.'];
@@ -17,7 +19,7 @@ const slides = [
     title: source.blocks[index + 1].text.replace(emphasis[order], `<em>${emphasis[order]}</em>`),
     subtitle: source.blocks[index].text,
     image: source.images[[0, 2, 3][order]].src,
-    href: source.blocks[index + 2].href,
+    href: destinations[order],
     contact: source.blocks[index + 2].text,
     label: source.blocks[index].text,
     kind: 'source',
@@ -26,21 +28,21 @@ const slides = [
 ---
 <section class="hero atelier-hero" data-home-section="hero" data-hero-kind="atelier" aria-labelledby="hero-title">
   <div class="hero-picture" aria-hidden="true">
-    {slides.map((slide, index) => <img data-hero-image={index} src={slide.image} alt="" hidden={index !== 0} fetchpriority={index === 0 ? 'high' : 'auto'} decoding="async" />)}
+    {slides.map((slide, index) => <img data-hero-image={index} src={slide.image} alt="" hidden={index !== 0} loading={index === 0 ? 'eager' : 'lazy'} fetchpriority={index === 0 ? 'high' : 'low'} decoding="async" />)}
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-lines" aria-hidden="true"><span></span><span></span></div>
   <div class="hero-container container">
     <div class="hero-main">
-      <p class="eyebrow hero-eyebrow"><span class="line"></span> BULL &amp; BEAR / INSURANCE BROKER</p>
-      <h1 id="hero-title" set:html={approvedTitle} />
+      <p class="eyebrow hero-eyebrow"><span class="line"></span> Seguros en México</p>
+      <h1 id="hero-title" aria-live="polite" set:html={approvedTitle} />
       <p class="hero-subtitle" id="hero-subtitle">{slides[0].subtitle}</p>
       <div class="hero-ctas">
         <a id="hero-contact" href="#contacto" class="button button-cream">Solicitar asesoría <span aria-hidden="true">↗</span></a>
         <a href="#soluciones" class="inline-link">Conoce nuestras soluciones <span aria-hidden="true">↘</span></a>
       </div>
     </div>
-    <div class="hero-vertical">EL FUTURO MERECE UNA MEJOR PERSPECTIVA</div>
+
   </div>
   <div class="hero-switcher" aria-label="Seguros destacados">
     {slides.map((slide, index) => <button type="button" data-hero-control={index} aria-label={slide.label} aria-pressed={index === 0 ? 'true' : 'false'} aria-controls="hero-title hero-subtitle">{String(index + 1).padStart(2, '0')}</button>)}
@@ -52,5 +54,10 @@ const slides = [
       <a data-slide-contact href={slide.href}>{slide.contact}</a>
     </div>)}
   </div>
-  <div class="hero-bottom container"><span>CIUDAD DE MÉXICO · MÉXICO</span><span>PROTECCIÓN CON PERSPECTIVA</span><a href="#filosofia">DESLIZA PARA DESCUBRIR <span aria-hidden="true">↓</span></a></div>
+  <nav class="hero-bottom container" aria-label="Soluciones">
+    {groups.map(group => <a href={`#${group.id}`}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d={group.icon} /></svg>
+      {group.title} <span aria-hidden="true">↘</span>
+    </a>)}
+  </nav>
 </section>

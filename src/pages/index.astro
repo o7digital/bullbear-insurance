@@ -4,43 +4,106 @@ import SEO from '../components/SEO.astro';
 import Header from '../components/Header.astro';
 import Hero from '../components/Hero.astro';
 import Footer from '../components/Footer.astro';
-import OriginalContent from '../components/OriginalContent.astro';
+import ServiceLinks from '../components/ServiceLinks.astro';
+import Articles from '../components/Articles.astro';
 import original from '../data/original-content.json';
-const widgets = original.pages['/'].widgets;
-const widget = id => widgets.find(item => item.id === id);
-const text = id => widget(id).blocks.find(block => block.tag !== 'a')?.text || '';
-const process = ['ee60330','386e75f','3dba684'].map(id => original.shared.process.find(item => item.id === id));
-const features = [['9c88eef','e497bb8'],['3fd6fb7','2068e2d'],['7a0d9ad','21e2e7d']];
+import { site } from '../lib/site';
+import { groups, quote, serviceBySlug } from '../lib/portfolio';
+
+const features = [
+  {
+    image: '9c88eef', title: 'Ciberseguridad',
+    copy: '¿Qué pasaría si mañana no pudieras acceder a tus sistemas? Revisa la interrupción del negocio, la recuperación de datos y los gastos de defensa.',
+    href: quote('financial', 'cyber'), label: 'Solicitar cotización',
+  },
+  ...['protector-de-capital-privado', 'beneficios-para-empleados'].map((slug, index) => ({
+    image: index === 0 ? '3fd6fb7' : '7a0d9ad', title: serviceBySlug(slug).title,
+    copy: serviceBySlug(slug).description, href: `/service/${slug}/`, label: 'Leer más',
+  })),
+];
+const steps = [
+  ['Análisis de riesgo', 'Identificamos contigo qué personas, bienes o actividades quieres proteger y qué riesgos te preocupan.'],
+  ['Comparación de ofertas', 'Te explicamos las diferencias entre propuestas, desde el deducible hasta los límites y las exclusiones. Tú eliges.'],
+  ['Atención en siniestros', 'Si ocurre un siniestro, te orientamos para reportarlo y damos seguimiento a la reclamación con tu aseguradora.'],
+];
+const faqs = [
+  { q: '¿Cómo elegir la cobertura adecuada?', a: 'El primer paso es identificar los riesgos más relevantes para tu situación. A partir de ahí, un asesor puede revisar alternativas y explicar sus coberturas, exclusiones y condiciones.' },
+  { q: '¿Puedo solicitar una revisión de mis seguros actuales?', a: 'Sí. Puedes plantear tus necesidades y solicitar una revisión de coberturas, sumas aseguradas y condiciones de las pólizas existentes.' },
+  { q: '¿Qué sucede cuando necesito usar mi seguro?', a: 'Cada producto y aseguradora tiene procesos específicos. Es importante conocerlos de antemano y contar con los canales adecuados para iniciar un reporte o una reclamación.' },
+];
 ---
-<!doctype html><html lang="es-MX"><head><SEO title="Bull & Bear Insurance Broker | Seguros en México" description="Asesoría y asistencia en la administración de riesgos. Seguros personales, empresariales, protección de datos y líneas financieras." /></head>
+<!doctype html>
+<html lang="es-MX">
+<head><SEO title="Bull & Bear Insurance Broker | Seguros en México" description="Asesoría y asistencia en la administración de riesgos. Seguros personales, empresariales, protección de datos y líneas financieras." /></head>
 <body class="source-home">
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <div class="concept-bar"><div class="container"><span>BULL &amp; BEAR</span><span>INSURANCE BROKER</span></div></div>
   <Header home />
   <main id="contenido" data-source-page="/">
     <Hero />
+    <section class="finder container" id="soluciones" aria-labelledby="solutions-title">
+      <div class="finder-intro">
+        <p class="eyebrow dark"><span class="line"></span> Soluciones</p>
+        <h2 id="solutions-title">¿Qué quieres proteger?</h2>
+        <nav class="finder-menu" aria-labelledby="solutions-title">
+          {groups.map(group => <a href={`#${group.id}`}>
+            <span>{group.title}</span><span aria-hidden="true">↗</span>
+          </a>)}
+        </nav>
+      </div>
+      <div class="finder-results">
+        {groups.map(group => <section id={group.id} aria-label={group.title} tabindex="-1">
+          <h3>{group.title}</h3>
+          <ServiceLinks slugs={group.slugs} />
+        </section>)}
+      </div>
+    </section>
 
-    <section class="philosophy" id="filosofia" data-home-section="company"><div class="container philosophy-grid">
-      <div class="philosophy-aside"><span class="section-number">01</span></div>
-      <div class="philosophy-heading" data-source-widget="13bdf0e"><h2>{text('13bdf0e')}</h2></div>
-      <div class="philosophy-copy" data-source-widget="74063de"><p>{original.shared.philosophy}</p><a class="line-link" href="/sobre-nosotros/">Sobre nosotros <span aria-hidden="true">↗</span></a></div>
-      <div class="philosophy-mark" aria-hidden="true">B<span>&amp;</span>B</div>
+    <section class="spotlight" aria-labelledby="spotlight-title">
+      <div class="container">
+        <h2 id="spotlight-title">Seguros destacados</h2>
+        <div class="spotlight-grid">{features.map(feature => (
+          <article>
+            <img src={original.pages['/'].widgets.find(w => w.id === feature.image).images[0].src} alt="" loading="lazy" decoding="async" />
+            <h3>{feature.title}</h3>
+            <p>{feature.copy}</p>
+            <a class="line-link inverse" href={feature.href}>{feature.label} <span aria-hidden="true">↗</span></a>
+          </article>
+        ))}</div>
+      </div>
+    </section>
+
+    <section class="approach container" id="filosofia">
+      <div>
+        <p class="eyebrow dark"><span class="line"></span> Nuestro enfoque</p>
+        <h2>Bull &amp; Bear<br/><em>Insurance Broker</em></h2>
+        <a class="line-link" href="/sobre-nosotros/">Sobre nosotros <span aria-hidden="true">↗</span></a>
+      </div>
+      <ol>{steps.map(([heading, copy], i) => <li><span aria-hidden="true">0{i + 1}</span><div><h3>{heading}</h3><p>{copy}</p></div></li>)}</ol>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow on-dark"><span class="line"></span> Contacto</p>
+          <h2 id="contact-title">Empecemos una conversación</h2>
+          <p>Cuéntanos qué necesitas proteger. Nuestro equipo atenderá tu solicitud de forma personalizada.</p>
+          <div class="contact-lines">
+            <a href="tel:+525515100605">{site.phone} <span aria-hidden="true">↗</span></a>
+            <a href={`mailto:${site.email}`}>{site.email} <span aria-hidden="true">↗</span></a>
+            <a href="/contacto/">{original.shared.footer.office} <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <ContactForm />
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title"><div class="container faq-grid">
+      <h2 id="faq-title">Preguntas frecuentes</h2>
+      <div class="faq-items">{faqs.map(item => <details class="faq-item">
+        <summary>{item.q}<span class="faq-plus" aria-hidden="true">+</span></summary><p>{item.a}</p>
+      </details>)}</div>
     </div></section>
-
-    <section class="process source-process" id="enfoque" data-home-section="approach"><div class="container"><div class="process-rows">{process.map((item,i)=><div class="process-row" data-source-widget={item.id}><span class="process-no">{String(i+1).padStart(2,'0')}</span><h3>{item.blocks.find(block=>block.tag==='h2')?.text}</h3><p>{item.blocks.filter(block=>block.tag==='p').map(block=>block.text).join(' ')}</p><span class="process-icon" aria-hidden="true"><img class="source-process-icon" src={item.images[0].src} alt="" width="30" height="30" loading="lazy" /></span></div>)}</div></div></section>
-
-    <section class="source-highlights" data-home-section="featured"><div class="container"><div class="source-feature-cards">{features.map(([imageId,copyId])=><article class="source-feature-card"><div data-source-widget={imageId}><img class="source-feature-image" src={widget(imageId).images[0].src} alt={widget(imageId).images[0].alt} loading="lazy" decoding="async" /></div><OriginalContent path="/" widgets={[widget(copyId)]} /></article>)}</div></div></section>
-
-    <section class="solutions source-personal" id="soluciones" data-home-section="personal"><div class="container"><div class="section-head"><div><p class="eyebrow dark" data-source-widget="999900f">{text('999900f')}</p><h2 id="solutions-title" data-source-widget="c6a628d">{text('c6a628d')}</h2></div></div><OriginalContent path="/" widgets={[widget('ee9cca3')]} />
-      <aside class="source-quote-banner"><div data-source-widget="74977ed"><h2>{text('74977ed')}</h2><a class="line-link inverse" href="/formulario-cuidado-de-personas/">Contáctanos <span aria-hidden="true">↗</span></a></div><div data-source-widget="19525c5"><img src={widget('19525c5').images[0].src} alt="" loading="lazy" decoding="async" /></div></aside>
-    </div></section>
-
-    <section class="solutions source-business" data-home-section="business"><div class="container"><div class="section-head"><div><p class="eyebrow dark" data-source-widget="9ae026a">{text('9ae026a')}</p><h2 data-source-widget="ebca75b">{text('ebca75b')}</h2></div></div><OriginalContent path="/" widgets={[widget('8e3c9cf')]} />
-      <aside class="source-quote-banner"><div data-source-widget="cb332dc"><h2>{text('cb332dc')}</h2><a class="line-link inverse" href="/formulario-danos/">Contáctanos <span aria-hidden="true">↗</span></a></div><div data-source-widget="17c8a4b"><img src={widget('17c8a4b').images[0].src} alt="" loading="lazy" decoding="async" /></div></aside>
-    </div></section>
-
-    <section class="contact" id="contacto" data-home-section="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div class="contact-copy"><div data-source-widget="ddfd51b"><h2 id="contact-title">{text('ddfd51b')}</h2></div><p>{original.shared.footer.question}</p><div class="contact-lines"><a href="mailto:contacto@bullandbear-insurancebroker.com">contacto@bullandbear-insurancebroker.com <span>↗</span></a><a href="tel:+525515100605">+52 55 1510 0605 <span>↗</span></a></div><div data-source-widget="db57cd1"><a class="line-link inverse" href="/contacto/">Contacto <span aria-hidden="true">↗</span></a></div></div><ContactForm /></div></section>
-
-    <section class="source-articles" data-home-section="articles"><div class="container"><OriginalContent path="/" widgets={[widget('c72a1c4')]} /></div></section>
-  </main><Footer />
+    <section class="reading container"><h2>Artículos</h2><Articles /></section>
+  </main>
+  <Footer />
 </body></html>
